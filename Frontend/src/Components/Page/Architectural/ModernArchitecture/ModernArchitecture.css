@@ -580,7 +580,7 @@
 .sh-testimonials__bg {
     position: absolute;
     inset: 0;
-    background: url('/Main-Slider-2.jpg') center/cover no-repeat;
+    background: url('/main-slider-2.webp') center/cover no-repeat;
     filter: brightness(0.7) saturate(1);
     z-index: 0;
 }

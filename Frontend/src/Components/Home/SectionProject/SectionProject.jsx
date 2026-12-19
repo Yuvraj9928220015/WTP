@@ -95,9 +95,9 @@ export default function SectionProject() {
                     {/* Section 1: Projects */}
                     <div className="row project-row">
                         <div data-aos="fade-right" className="col-lg-6 col-md-12 order-lg-1 order-2">
-                            <div className="project-card" onClick={() => handleImageClick('/New-5.png')}>
+                            <div className="project-card" onClick={() => handleImageClick('/new-5.webp')}>
                                 <div id='Section-image-container' className="image-container">
-                                    <img src="/New-5.png" alt="Kota Project" loading="lazy" />
+                                    <img src="/new-5.webp" alt="Kota Project" loading="lazy" />
                                     <div className="overlay">
                                         <div className="overlay-content">
                                             <h3> Constitutional Park, Jaipur</h3>
@@ -118,9 +118,9 @@ export default function SectionProject() {
                         <div data-aos="fade-left" className="col-lg-6 col-md-12 order-lg-2 order-1 mt-">
                             <div className="row g-2 h-100">
                                 <div className="col-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/New-6.png')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/new-6.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/New-6.png" alt='Jaipur Project' loading="lazy" />
+                                            <img src="/new-6.webp" alt='Jaipur Project' loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Mahatma Gandhi Statue </h3>
@@ -137,9 +137,9 @@ export default function SectionProject() {
                                     </div>
                                 </div>
                                 <div data-aos="zoom-out-left" className="col-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/New-7.png')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/new-7.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/New-7.png" alt="RAAS Chhatrasagar" loading="lazy" />
+                                            <img src="/new-7.webp" alt="RAAS Chhatrasagar" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Arjuna Pratima, SMS Stadium Jaipur</h3>
@@ -174,9 +174,9 @@ export default function SectionProject() {
                             </div>
                         </div>
                         <div data-aos="fade-right" className="col-lg-6 col-md-12">
-                            <div className="project-card" onClick={() => handleImageClick('/Amirtsar.jpg')}>
+                            <div className="project-card" onClick={() => handleImageClick('/home-page-new-1.webp')}>
                                 <div id='Section-image-container' className="image-container">
-                                    <img src="/Amirtsar.jpg" alt="Commercial Project" loading="lazy" />
+                                    <img src="/home-page-new-1.webp" alt="Commercial Project" loading="lazy" />
                                     <div className="overlay">
                                         <div className="overlay-content">
                                             <h3>Amritsar City Development</h3>
@@ -196,9 +196,9 @@ export default function SectionProject() {
                         <div data-aos="fade-left" className="col-lg-6 col-md-12">
                             <div data-aos="zoom-out-left" className="row h-100">
                                 <div className="col-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/New-9.png')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/home-page-new-5.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/New-9.png" alt="WTP Project" loading="lazy" />
+                                            <img src="/home-page-new-5.webp" alt="WTP Project" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Kota City Transformation</h3>
@@ -213,9 +213,9 @@ export default function SectionProject() {
                                     </div>
                                 </div>
                                 <div data-aos="zoom-out-left" className="col-lg-12 col-md-12 col-sm-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/LandscapeArchitecture-4.jpg')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/home-page-new-8.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/LandscapeArchitecture-4.jpg" alt="Omex Chok" loading="lazy" />
+                                            <img src="/home-page-new-8.webp" alt="Omex Chok" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Peacock Garden, Jaipur</h3>
@@ -254,9 +254,9 @@ export default function SectionProject() {
                         <div className="col-lg-12 mt-4 col-md-12">
                             <div className="row g-5 h-100">
                                 <div className="col-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/New-11.png')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/new-11.webp')}>
                                         <div id='Shiv_Vilas' className="">
-                                            <img src="/New-11.png" alt="Riverfront Development" loading="lazy" />
+                                            <img src="/new-11.webp" alt="Riverfront Development" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Hotel Shiv Vilas</h3>
@@ -271,9 +271,9 @@ export default function SectionProject() {
                                     </div>
                                 </div>
                                 <div data-aos="fade-right" className="col-lg-6 col-md-6 col-sm-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/JaipurCollege.jpg')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/jaipurcollege.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/JaipurCollege.jpg" alt="Gold Palace, Jaipur" loading="lazy" />
+                                            <img src="/jaipurcollege.webp" alt="Gold Palace, Jaipur" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Nana Ki Haveli Resort</h3>
@@ -288,9 +288,9 @@ export default function SectionProject() {
                                     </div>
                                 </div>
                                 <div data-aos="fade-left" className="col-lg-6 col-md-6 col-sm-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/Shakun-hotel.jpg')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/shakun-hotel.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/Shakun-hotel.jpg" alt="Eco-Resort Masterplan" loading="lazy" />
+                                            <img src="/shakun-hotel.webp" alt="Eco-Resort Masterplan" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>Shakun Hotel</h3>
@@ -308,9 +308,9 @@ export default function SectionProject() {
                         </div>
 
                         <div data-aos="fade-up" className="col-lg-12 col-md-12">
-                            <div className="project-card" onClick={() => handleImageClick('/Hotels-&-Resorts-1.JPG')}>
+                            <div className="project-card" onClick={() => handleImageClick('/hotels-&-resorts-1.webp')}>
                                 <div id='Section-image-container' className="image-container">
-                                    <img src="/Hotels-&-Resorts-1.JPG" alt="Greenfield Township" loading="lazy" />
+                                    <img src="/hotels-&-resorts-1.webp" alt="Greenfield Township" loading="lazy" />
                                     <div className="overlay">
                                         <div className="overlay-content">
                                             <h3>Rajasthali Resort, Jaipur</h3>

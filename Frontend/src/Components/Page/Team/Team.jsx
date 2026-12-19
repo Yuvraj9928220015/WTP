@@ -40,21 +40,21 @@ export default function Team() {
         {
             id: 1,
             name: "Mrs. Ruchi Bartaria",
-            image: "/Ruchi-Bartaria.png",
+            image: "/ruchi-bartaria.webp",
             category: "Management Team",
             description: "Vice Chairperson - Sincere Group of Companies",
         },
         {
             id: 2,
             name: "Ms. Ashmita Bartaria",
-            image: "/Ashmita-Bartaria.png",
+            image: "/ashmita-bartaria.webp",
             category: "Management Team",
             description: "Director - Sincere Group of Companies",
         },
         {
             id: 3,
             name: "Mr. Kamal Sharma",
-            image: "/Kamal-Sharma.jpg",
+            image: "/kamal-sharma.webp",
             category: "Management Team",
             description: "Director - Sincere Group of Companies",
         },
@@ -63,21 +63,21 @@ export default function Team() {
         {
             id: 4,
             name: "Mr. Ram Chaudhary",
-            image: "/Ram-Chaudhary.jpg",
+            image: "/ram-chaudhary.webp",
             category: "Administration Team",
             description: "General Manager",
         },
         {
             id: 5,
             name: "Ms. Reena Jangid",
-            image: "/Reena.jpg",
+            image: "/reena.webp",
             category: "Administration Team",
             description: "Manager - Admin & Marketing",
         },
         {
             id: 6,
             name: "Mr. Arvind Sharma",
-            image: "/Arvind-Kumar.jpg",
+            image: "/arvind-kumar.webp",
             category: "Administration Team",
             description: "HR & IT Manager",
         },
@@ -86,7 +86,7 @@ export default function Team() {
         {
             id: 7,
             name: "Mr. Shashank Jain",
-            image: "/shashank-Jain.jpg",
+            image: "/shashank-jain.webp",
             category: "Sincere Architect Team",
             description: "Head of Department",
         },
@@ -100,7 +100,7 @@ export default function Team() {
         {
             id: 9,
             name: "Mr. Shreyash Mehrotra",
-            image: "/Shreyash-Mehrotra.jpg",
+            image: "/shreyash-mehrotra.webp",
             category: "Sincere Architect Team",
             description: "Senior Architect",
         },
@@ -114,7 +114,7 @@ export default function Team() {
         {
             id: 11,
             name: "Ms. Simran Walia",
-            image: "/Simran-Walia.png",
+            image: "/simran-walia.webp",
             category: "Sincere Architect Team",
             description: "Senior Architect",
         },
@@ -128,7 +128,7 @@ export default function Team() {
         {
             id: 13,
             name: "Mr. Anoop Sharma",
-            image: "/Anoop-Sharma.jpg",
+            image: "/anoop-sharma.webp",
             category: "Sincere Architect Team",
             description: "Graphics Designer",
         },
@@ -142,28 +142,28 @@ export default function Team() {
         {
             id: 15,
             name: "Ms. Amisha Tak",
-            image: "/Amisha-Talk.png",
+            image: "/amisha-talk.webp",
             category: "Sincere Architect Team",
             description: "Architect",
         },
         {
             id: 16,
             name: "Mr. Gaurav Kumar Suthar",
-            image: "/Gaurav-Suthar.jpg",
+            image: "/gaurav-suthar.webp",
             category: "Sincere Architect Team",
             description: "Architect",
         },
         {
             id: 17,
             name: "Mr. Ankit Asiwal",
-            image: "/ANKIT-ASIWAL.jpg",
+            image: "/ankit-asiwal.webp",
             category: "Sincere Architect Team",
             description: "Architect",
         },
         {
             id: 18,
             name: "Ms. Harshita Jain",
-            image: "/Harshita-Jain.jpg",
+            image: "/harshita-jain.webp",
             category: "Sincere Architect Team",
             description: "Architect",
         },
@@ -172,56 +172,56 @@ export default function Team() {
         {
             id: 19,
             name: "Mr. Babu Lal Nayak",
-            image: "/Babulal.jpg",
+            image: "/babulal.webp",
             category: "Civil Engineering Department",
             description: "Senior Structural Engineer",
         },
         {
             id: 22,
             name: "Mr. Mukesh Mathur",
-            image: "/Mukesh-Mathur.jpg",
+            image: "/mukesh-mathur.webp",
             category: "Civil Engineering Department",
             description: "Senior Civil Engineer",
         },
         {
             id: 20,
             name: "Mr. Ajay Singh Choudhary",
-            image: "/Ajay-Chaudhary.jpg",
+            image: "/ajay-chaudhary.webp",
             category: "Civil Engineering Department",
             description: "Structural Engineer",
         },
         {
             id: 21,
             name: "Mr. Aditya Mathur",
-            image: "/Aditya-Mathur.jpg",
+            image: "/aditya-mathur.webp",
             category: "Civil Engineering Department",
             description: "Civil Engineer",
         },
         {
             id: 25,
             name: "Mr. Rajesh Gupta",
-            image: "/Rajesh-Gupta.jpg",
+            image: "/rajesh-gupta.webp",
             category: "Civil Engineering Department",
             description: "Senior Electrical Engineer",
         },
         {
             id: 26,
             name: "Mr. Vivek Sharma",
-            image: "/Vivek-Sharma.jpg",
+            image: "/vivek-sharma.webp",
             category: "Civil Engineering Department",
             description: "Senior MEP Engineer",
         },
         {
             id: 27,
             name: "Mr. Y.V.R. Murthy",
-            image: "/YVR-Murthy.jpg",
+            image: "/yvr-murthy.webp",
             category: "Civil Engineering Department",
             description: "Senior MEP Engineer",
         },
         {
             id: 28,
             name: "Mr. Rahul Saini",
-            image: "/Rahul-Saini.jpg",
+            image: "/rahul-saini.webp",
             category: "Civil Engineering Department",
             description: "Electrical Engineer",
         },
@@ -240,7 +240,7 @@ export default function Team() {
                 {/* Hero Banner Section */}
                 <div className="banner-section">
                     <img
-                        src="/Team-Banner.jpg"
+                        src="/team-banner.webp"
                         alt="About Us Banner"
                         className="banner-image"
                     />
@@ -289,7 +289,7 @@ export default function Team() {
 
                         <div className="umbra-image-wrapper">
                             <img
-                                src="/Dr-Anoop-Bartaria.jpg"
+                                src="/dr-anoop-bartaria.webp"
                                 alt="ANOOP BARTARIA"
                                 className="umbra-ceo-image"
                             />
@@ -304,12 +304,12 @@ export default function Team() {
                         <div className="why-choose-left">
                             <div className="why-choose-images">
                                 <img
-                                    src="/About-image.png"
+                                    src="/about-image.webp"
                                     alt="Team working together"
                                     className="why-choose-main-image"
                                 />
                                 <img
-                                    src="/About-image-1.png"
+                                    src="/about-image-1.webp"
                                     alt="Architecture project"
                                     className="why-choose-overlay-image"
                                 />

@@ -21,7 +21,7 @@ export default function Heritage() {
                         <div className="heritage-banner-container">
                             <div className="heritage-banner-wrapper">
                                 <img
-                                    src={"/virasat.png"}
+                                    src={"/new-heritage-architecture-banner.webp"}
                                     alt={"Heritage Banner"}
                                     className="heritage-banner-image"
                                 />
@@ -68,7 +68,7 @@ export default function Heritage() {
                             <div className="heritage-banner-container heritage-banner-secondary">
                                 <div className="heritage-banner-wrapper heritage-banner-wrapper-2">
                                     <img
-                                        src={"/New-33.jpeg"}
+                                        src={"/new-33.webp"}
                                         alt={"Heritage Banner 2"}
                                         className="heritage-banner-image"
                                     />

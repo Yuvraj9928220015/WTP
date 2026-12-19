@@ -1,7 +1,7 @@
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import Navbar from "./Components/Navbar/Navbar";
 import Footer from "./Components/Footer/Footer";
 import Clients from "./Components/Clients/Clients"
@@ -40,6 +40,30 @@ import PatrikaGate from './Components/Page/Architectural/PatrikaGate/PatrikaGate
 import WorldTradePark from './Components/Page/Architectural/WorldTradePark/WorldTradePark';
 import JaipurCity from './Components/Page/Architectural/JaipurCity/JaipurCity';
 import ToranDwar from './Components/Page/Architectural/ToranDwar/ToranDwar';
+import Amritsar from './Components/Page/Architectural/Amritsar/Amritsar';
+
+// ── Blog (new) ──
+import BlogPage from './Components/Blog/BlogPage';
+import BlogDetail from './Components/Blog/BlogDetail';
+import AdminBlog from './Components/AdminBlog/AdminBlog';
+import EditBlog from './Components/AdminBlog/EditBlog';
+
+function Layout({ children }) {
+  const { pathname } = useLocation();
+  const isAdmin = pathname.startsWith("/admin-blog");
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return (
+    <>
+      {!isAdmin && <Navbar />}
+      {children}
+      {!isAdmin && <Footer />}
+    </>
+  );
+}
 
 export default function App() {
   useEffect(() => {
@@ -52,47 +76,55 @@ export default function App() {
   return (
     <>
       <BrowserRouter>
-        <Navbar />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/clients" element={<Clients />} />
-          {/* <Route path="/Work" element={<Work />} /> */}
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/about" element={<About />} />
-          {/* <Route path="/WorkGrid" element={<WorkGrid />} /> */}
-          <Route path="/awards" element={<Awards />} />
-          {/* <Route path="/Team" element={<Team />} /> */}
-          <Route path="/modern-architecture" element={<ModernArchitecture />} />
-          <Route path="/landscape-architecture" element={<LandscapeArchitecture />} />
-          <Route path="/interior-designing" element={<InteriorDesigning />} />
-          <Route path="/civil-engineering" element={<CivilEngineering />} />
-          <Route path="/upcoming" element={<Upcoming />} />
-          <Route path="/sculptures" element={<Sculptures />} />
-          <Route path="/monuments" element={<Monuments />} />
-          <Route path="/conservation" element={<Conservation />} />
-          <Route path="/lllumination" element={<Lllumination />} />
-          <Route path="/heritage" element={<Heritage />} />
-          <Route path="/sustainability" element={<Sustainability />} />
-          <Route path="/news" element={<News />} />
-          <Route path="/heritage/:id" element={<HeritageDetails />} />
-          <Route path="/collections/:collectionId" element={<ModernArchitectureDetailPage />} />
-          <Route path="/design/:id" element={<DesignDetailPage />} />
-          <Route path="/urban-transformation" element={<UrbanTransformation />} />
-          <Route path="/chambal-riverFront" element={< ChambalRiverFront />} />
-          <Route path="/cityPark" element={< CityPark />} />
-          <Route path="/ViewPage1" element={< ViewPage1 />} />
-          <Route path="/medical-infrastructure" element={< Hospitals />} />
-          <Route path="/hotels" element={< Hotels />} />
-          <Route path="/kota-city-transformation" element={< KotaCityTransformation />} />
-          <Route path="/urban-city-transformation" element={< UrbanCityTransformation />} />
-          <Route path="/PatrikaGate" element={< PatrikaGate />} />
-          <Route path="/WorldTradePark" element={< WorldTradePark />} />
-          <Route path="/JaipurCity" element={< JaipurCity />} />
-          <Route path="/ToranDwar" element={< ToranDwar />} />
-        </Routes>
-        <Footer />
-      </BrowserRouter>
+        <Layout>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/clients" element={<Clients />} />
+            {/* <Route path="/Work" element={<Work />} /> */}
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/amritsar" element={<Amritsar />} />
+            {/* <Route path="/WorkGrid" element={<WorkGrid />} /> */}
+            <Route path="/awards" element={<Awards />} />
+            {/* <Route path="/Team" element={<Team />} /> */}
+            <Route path="/modern-architecture" element={<ModernArchitecture />} />
+            <Route path="/landscape-architecture" element={<LandscapeArchitecture />} />
+            <Route path="/interior-designing" element={<InteriorDesigning />} />
+            <Route path="/civil-engineering" element={<CivilEngineering />} />
+            <Route path="/upcoming" element={<Upcoming />} />
+            <Route path="/sculptures" element={<Sculptures />} />
+            <Route path="/monuments" element={<Monuments />} />
+            <Route path="/conservation" element={<Conservation />} />
+            <Route path="/lllumination" element={<Lllumination />} />
+            <Route path="/heritage" element={<Heritage />} />
+            <Route path="/sustainability" element={<Sustainability />} />
+            <Route path="/news" element={<News />} />
+            <Route path="/heritage/:id" element={<HeritageDetails />} />
+            <Route path="/collections/:collectionId" element={<ModernArchitectureDetailPage />} />
+            <Route path="/design/:id" element={<DesignDetailPage />} />
+            <Route path="/urban-transformation" element={<UrbanTransformation />} />
+            <Route path="/chambal-riverFront" element={<ChambalRiverFront />} />
+            <Route path="/cityPark" element={<CityPark />} />
+            <Route path="/ViewPage1" element={<ViewPage1 />} />
+            <Route path="/medical-infrastructure" element={<Hospitals />} />
+            <Route path="/hotels" element={<Hotels />} />
+            <Route path="/kota-city-transformation" element={<KotaCityTransformation />} />
+            <Route path="/urban-city-transformation" element={<UrbanCityTransformation />} />
+            <Route path="/PatrikaGate" element={<PatrikaGate />} />
+            <Route path="/WorldTradePark" element={<WorldTradePark />} />
+            <Route path="/JaipurCity" element={<JaipurCity />} />
+            <Route path="/ToranDwar" element={<ToranDwar />} />
 
+            {/* Blog */}
+            <Route path="/blogs" element={<BlogPage />} />
+            <Route path="/blogs/:slug" element={<BlogDetail />} />
+
+            {/* Blog Admin */}
+            <Route path="/admin-blog" element={<AdminBlog />} />
+            <Route path="/admin-blog/edit" element={<EditBlog />} />
+          </Routes>
+        </Layout>
+      </BrowserRouter>
     </>
   )
 }

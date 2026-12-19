@@ -1,0 +1,507 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&family=La+Belle+Aurore&display=swap');
+
+.jc-landing-wrapper {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    color: #2e2620;
+    overflow-x: hidden;
+}
+
+.jc-landing-wrapper *,
+.jc-landing-wrapper *::before,
+.jc-landing-wrapper *::after {
+    box-sizing: border-box;
+}
+
+.jc-container {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.jc-section-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #1f1e1e;
+    display: block;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.jc-section-label-light {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #f7d2c4;
+    display: block;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.jc-desc-para {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #594d43;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.jc-link-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #2e2620;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #2e2620;
+    padding-bottom: 5px;
+    transition: gap 0.3s ease;
+    text-transform: uppercase;
+}
+
+.jc-link-btn:hover {
+    gap: 14px;
+}
+
+.jc-link-btn-light {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #ffffff99;
+    padding-bottom: 5px;
+    transition: gap 0.3s ease;
+    text-transform: uppercase;
+}
+
+.jc-link-btn-light:hover {
+    gap: 14px;
+}
+
+.jc-sun-icon {
+    color: #c4967a;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.jc-handwritten-title {
+    font-family: 'La Belle Aurore', cursive;
+    font-size: 20px;
+    color: #705847;
+    display: block;
+}
+
+.jc-handwritten-text {
+    font-family: 'La Belle Aurore', cursive;
+    font-size: 15px;
+    color: #8c725e;
+    margin: 2px 0 0 0;
+    line-height: 1.2;
+}
+
+/* ── Hero ── */
+.jc-hero {
+    position: relative;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    line-height: 0;
+}
+
+.jc-hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.jc-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            #2b1a10bf 0%,
+            #2b1a104d 50%,
+            #2b1a100d 100%);
+}
+
+.jc-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.jc-sub-tag {
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 500;
+    color: #f7d2c4;
+    margin-bottom: 20px;
+    display: block;
+    text-transform: uppercase;
+}
+
+.jc-hero-title {
+    font-family: 'Cinzel', serif;
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0 0 30px 0;
+    letter-spacing: 2px;
+}
+
+.jc-hero-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border-left: 2px solid #c4967a;
+    padding-left: 18px;
+}
+
+.jc-designer-name {
+    font-family: 'Cinzel', serif;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #f7d2c4;
+    font-weight: 600;
+}
+
+.jc-designer-title {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #fdf6eeb3;
+    text-transform: uppercase;
+}
+
+.jc-profile {
+    padding: 60px 0;
+    position: relative;
+    background-color: #f5ede0;
+    overflow: hidden;
+}
+
+#jc-container-profile {
+    display: grid;
+    grid-template-columns: 1fr 1.7fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.jc-profile-image-zone {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.jc-image-img {
+    width: 100%;
+    mix-blend-mode: multiply;
+    transition: filter 0.5s ease;
+}
+
+.jc-profile-name {
+    font-family: 'Cinzel', serif;
+    font-size: 36px;
+    color: #2b1f15;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.jc-gallery-section {
+    padding: 100px 0;
+}
+
+.jc-bg-light {
+    background-color: #f5ede0;
+}
+
+.jc-bg-dark {
+    background-color: #924d3a;
+    color: #fdf6ee;
+}
+
+.jc-bg-dark .jc-heading {
+    color: #fdf6ee;
+}
+
+.jc-bg-dark .jc-desc-para {
+    color: #e6d3c8;
+}
+
+.jc-bg-dark .jc-section-label {
+    color: #f7d2c4;
+}
+
+.jc-bg-dark .jc-link-btn {
+    color: #fdf6ee;
+    border-bottom: 1px solid #fdf6ee;
+}
+
+.kota-slider-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.kota-prev-btn {
+    background-color: #c4967a;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.kota-section-heading {
+    font-family: 'Cinzel', serif;
+    font-size: 36px;
+    color: #f5f5f5;
+    margin-top: 0;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.kota-next-btn {
+    background-color: #c4967a;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ══════════════════════════════════════════════
+   STREET SHOW — Amritsar Golden Temple Section
+   ══════════════════════════════════════════════ */
+
+.street-show-section {
+    position: relative;
+    padding: 100px 0;
+    background-color: #f3f3f3;
+    color: #fdf6ee;
+    overflow: hidden;
+}
+
+.street-bg-glow {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    filter: blur(130px);
+    opacity: 0.28;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.street-bg-glow--left {
+    top: -100px;
+    left: -120px;
+    background: #d4a27a;
+}
+
+.street-bg-glow--right {
+    bottom: -140px;
+    right: -100px;
+    background: #f7d2c4;
+}
+
+.street-label-center {
+    display: block;
+    font-size: 16px;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+.street-intro {
+    max-width: 680px;
+    margin: 0 auto 50px;
+    text-align: center;
+    color: #1a1a1a;
+    position: relative;
+    z-index: 1;
+}
+
+.kota-heading-dark {
+    color: #1a1a1a;
+}
+
+.street-show-grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px;
+    margin-top: 20px;
+}
+
+.street-card {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.street-card:hover,
+.street-card--active {
+    transform: translateY(-8px);
+}
+
+.street-card--collage {
+    grid-column: span 2;
+}
+
+/* ── Single Image Card ── */
+.amritsar-street-card-img-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 7 / 5;
+    overflow: hidden;
+}
+
+.street-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+.street-card:hover .street-card-img,
+.street-card--active .street-card-img {
+    transform: scale(1.08);
+}
+
+.street-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            #3a1a10f0 0%,
+            #3a1a1066 20%,
+            #3a1a100d 40%);
+}
+
+.street-card-collage-wrap {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 14px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 6px;
+}
+
+.street-collage-main {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.street-collage-side {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.street-collage-sub {
+    position: relative;
+    flex: 1;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.street-card-collage-wrap .street-card-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.street-card-info {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 20px 22px;
+    z-index: 2;
+}
+
+.street-card-title {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #f7d2c4;
+    margin: 0 0 8px 0;
+}
+
+.street-card-desc {
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: #e6d3c8;
+    font-weight: 300;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, opacity 0.4s ease;
+}
+
+.street-card:hover .street-card-desc,
+.street-card--active .street-card-desc {
+    max-height: 100px;
+    opacity: 1;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+    .street-show-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .street-card-collage-wrap {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+@media (max-width: 640px) {
+    .street-show-section {
+        padding: 60px 0;
+    }
+
+    .street-show-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .street-card--collage {
+        grid-column: span 1;
+    }
+
+    .street-card-collage-wrap {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1.4fr 1fr;
+        aspect-ratio: 3 / 4;
+    }
+
+    .street-collage-side {
+        flex-direction: row;
+    }
+
+    .street-card-desc {
+        max-height: 100px;
+        opacity: 1;
+    }
+}

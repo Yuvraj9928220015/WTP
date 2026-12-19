@@ -1,21 +1,19 @@
 import { useEffect, useState } from "react";
 import "./WorldTradePark.css";
 
-/* ════════════════════ DATA  ═══════════════════ */
-
 const streets = [
     {
-        img: "/WorldTradePark-13.jpeg",
+        img: "/worldtradepark-13.webp",
         title: "Pyramid Street",
         desc: "Charming ambience with an Eiffel Tower replica and Parisian cafes",
     },
     {
-        img: "/WorldTradePark-12.jpeg",
+        img: "/worldtradepark-12.webp",
         title: "Roman Street",
         desc: "Elegant Roman architecture, marble statues and columns",
     },
     {
-        img: "/WorldTradePark-10.jpeg",
+        img: "/worldtradepark-10.webp",
         title: "Oxford Street",
         desc: "Classic British design with a vintage vibe",
     },
@@ -23,12 +21,12 @@ const streets = [
 
 const luxSpaces = [
     {
-        img: "/WorldTradePark-18.jpeg",
+        img: "/worldtradepark-18.webp",
         title: "Plush Multiplex",
         desc: "High-end multiplex with plush seats, advanced sound & projection",
     },
     {
-        img: "/WorldTradePark-6.jpg",
+        img: "/worldtradepark-6.webp",
         title: "Vibrant Food Hall",
         desc: "Toran Dwar Jaipur stands as a stirring blend of tradition and modernity, drawing inspiration from India's rich past to create an iconic landmark for the",
     },
@@ -42,9 +40,6 @@ const luxTags = [
     // "Gourmet Food Court",
 ];
 
-
-/* ════════════════ SHARED — Gold Divider ═════════════════ */
-
 function GoldDivider() {
     return (
         <div className="sec-divider">
@@ -55,8 +50,6 @@ function GoldDivider() {
     );
 }
 
-
-/* ═══════════════ SHARED — SVG Corner ════════════════ */
 
 function Corner({ pos }) {
     return (
@@ -69,9 +62,6 @@ function Corner({ pos }) {
     );
 }
 
-
-/* ══════════════ HERO SECTION ═════════════════ */
-
 function HeroSection() {
     const [ready, setReady] = useState(false);
     useEffect(() => {
@@ -83,15 +73,13 @@ function HeroSection() {
         <>
             <div className="wtp-wrapper">
                 <img
-                    src="/WorldTradePark-Banner-1.png"
+                    src="/worldtradepark-banner-1.webp"
                     alt="World Trade Park Jaipur"
                     className="wtp-bg"
                 />
 
-                {/* Dark overlay — now properly styled */}
                 <div className="wtp-overlay" />
 
-                {/* Text Content */}
                 <div className="wtp-content">
                     <h1 className="wtp-title">WORLD TRADE PARK</h1>
                     <h2 className="wtp-subtitle">Jaipur</h2>
@@ -108,9 +96,6 @@ function HeroSection() {
         </>
     );
 }
-
-
-/* ════════════════ GLOBAL THEMED INTERIORS ═══════════════════ */
 
 function StreetCard({ card }) {
     return (
@@ -139,7 +124,7 @@ function LeftThumb() {
                 <p className="global-thumb-tip">
                     Futuristic facade with<br />sleek glass exteriors
                 </p>
-                <img src="/WorldTradePark-19.jpeg" alt="Sleek Glass Facade" />
+                <img src="/worldtradepark-19.webp" alt="Sleek Glass Facade" />
                 <div className="global-thumb-label">Sleek Glass Facade</div>
             </div>
         </>
@@ -151,9 +136,9 @@ function RightThumb() {
         <>
             <div className="global-thumb right">
                 <p className="global-thumb-tip">
-                     contemporary interior designs seamlessly<br />blending with refined luxury
+                    contemporary interior designs seamlessly<br />blending with refined luxury
                 </p>
-                <img src="/WorldTradePark-20.jpeg" alt="Grand Atrium" />
+                <img src="/worldtradepark-20.webp" alt="Grand Atrium" />
                 <div className="global-thumb-label">Grand Atrium</div>
             </div>
         </>
@@ -182,7 +167,7 @@ function GlobalSection() {
                         <div className="row">
                             <div className="col-6">
                                 <div className="global-cards-Box">
-                                    <img src="/WorldTradePark-2.JPG" alt="" />
+                                    <img src="/worldtradepark-2.webp" alt="" />
                                     <div className="WorldTradePark-content">
                                         <div class="street-card-title-row" bis_skin_checked="1">
                                             <span class="stc-line l"></span>
@@ -195,7 +180,7 @@ function GlobalSection() {
                             </div>
                             <div className="col-6">
                                 <div className="global-cards-Box">
-                                    <img src="/WorldTradePark-9.jpeg" alt="" />
+                                    <img src="/worldtradepark-9.webp" alt="" />
                                     <div className="WorldTradePark-content">
                                         <div class="street-card-title-row" bis_skin_checked="1">
                                             <span class="stc-line l"></span>
@@ -278,7 +263,7 @@ function LuxuriousSection() {
                         <div className="row">
                             <div className="col-6">
                                 <div className="World-Class-Box">
-                                    <img src="/WorldTradePark-16.jpeg" alt="" />
+                                    <img src="/worldtradepark-16.webp" alt="" />
                                     <div class="lux-card-overlay" bis_skin_checked="1"></div>
                                     <div className="World-Class-Box-container">
                                         <div className="World-Class-Box-title">
@@ -293,7 +278,7 @@ function LuxuriousSection() {
                             </div>
                             <div className="col-6">
                                 <div className="World-Class-Box">
-                                    <img src="/WorldTradePark-17.jpeg" alt="" />
+                                    <img src="/worldtradepark-17.webp" alt="" />
                                     <div class="lux-card-overlay" bis_skin_checked="1"></div>
                                     <div className="World-Class-Box-container">
                                         <div className="World-Class-Box-title">

@@ -7,7 +7,7 @@ export default function Sustainability() {
                 {/* Hero Section */}
                 <div className='About_container_image'>
                     <img
-                        src="/Sustainability-Banner.JPG"
+                        src="/sustainability-banner.webp"
                         alt="Modern Architecture Interior Design"
                         loading="lazy"
                     /> 
@@ -91,7 +91,7 @@ export default function Sustainability() {
                                 </div>
                                 <div
                                     className="Sustainability-image"
-                                    style={{ backgroundImage: "url('/New-56.png')" }}
+                                    style={{ backgroundImage: "url('/new-56.webp')" }}
                                 ></div>
                             </div>
                         </section>

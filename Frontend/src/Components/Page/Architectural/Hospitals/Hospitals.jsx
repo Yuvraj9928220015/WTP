@@ -61,7 +61,7 @@ export default function Hospitals() {
         },
         {
             id: 2,
-            image: "/New-55.jpeg",
+            image: "/new-55.webp",
             price: "$850,000",
             address: "456 Market Street",
             sqft: "2,890",
@@ -71,7 +71,7 @@ export default function Hospitals() {
         },
         {
             id: 3,
-            image: "/Hospital_RHL.jpg",
+            image: "/hospital_rhl.webp",
             price: "$1,200,000",
             address: "123 Pacific Avenue",
             sqft: "4,100",
@@ -170,23 +170,10 @@ export default function Hospitals() {
                 {/* Banner Section */}
                 <div className='About_container_image'>
                     <img
-                        src="/EHCC-Hospital.jpg"
+                        src="/new-medical-infrastructure-banner.webp"
                         alt="Modern Architecture Interior Design"
                         loading="lazy"
                     />
-                    <div className="image_overlay">
-                        <div className="overlay_content">
-                            <h1> Medical Infrastructure</h1>
-                            <div className="Sustainability-prag-section">
-                                <p className='Sustainability-prag'>
-                                    At Sincere Architects, we design hospitals that heal with care. Our spaces
-                                    use natural light, efficient layouts, and calming aesthetics, combined with
-                                    modern technology and sustainable solutions to create trusted, world
-                                    class healthcare environments.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
 
                 {/* Property Match Section */}
@@ -211,9 +198,9 @@ export default function Hospitals() {
                             {/* ✅ FIXED: section3Ref aur data-section="section3" — Medical ke liye alag */}
 
                             <div data-aos="fade-right" className="col-lg-6 col-md-12">
-                                <div className="project-card" onClick={() => handleImageClick('/IPD-image.jpeg')}>
+                                <div className="project-card" onClick={() => handleImageClick('/ipd-image.webp')}>
                                     <div id='Section-image-container' className="image-container">
-                                        <img src="/IPD-image.jpeg" alt="Commercial Project" loading="lazy" />
+                                        <img src="/ipd-image.webp" alt="Commercial Project" loading="lazy" />
                                         <div className="overlay">
                                             <div className="overlay-content">
                                                 <h3>IPD Tower</h3>
@@ -232,9 +219,9 @@ export default function Hospitals() {
                             <div data-aos="fade-left" className="col-lg-6 col-md-12">
                                 <div data-aos="zoom-out-left" className="row h-100">
                                     <div className="col-12">
-                                        <div className="project-card" onClick={() => handleImageClick('/05_ EHCC.jpeg')}>
+                                        <div className="project-card" onClick={() => handleImageClick('/05_-ehcc.webp')}>
                                             <div id='Section-image-container' className="image-container">
-                                                <img src="/05_ EHCC.jpeg" alt="WTP Project" loading="lazy" />
+                                                <img src="/05_-ehcc.webp" alt="WTP Project" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>EHCC Hospital</h3>
@@ -248,9 +235,9 @@ export default function Hospitals() {
                                         </div>
                                     </div>
                                     <div data-aos="zoom-out-left" className="col-lg-12 col-md-12 col-sm-12">
-                                        <div className="project-card" onClick={() => handleImageClick('/RHL-2.jpeg')}>
+                                        <div className="project-card" onClick={() => handleImageClick('/rhl-2.webp')}>
                                             <div id='Section-image-container' className="image-container">
-                                                <img src="/RHL-2.jpeg" alt="Omex Chok" loading="lazy" />
+                                                <img src="/rhl-2.webp" alt="Omex Chok" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>RHL Hospital</h3>

@@ -5,17 +5,17 @@ const products = [
     {
         title: 'Paving',
         desc: 'Sandstone can be cut into a wide range of sizes for use as paving, capping or step treads. Pavers up to 1000 x 500 are cost effective, and large format pavers can really make a bold statement.',
-        img: '/LandscapeArchitecture-6.jpg',
+        img: '/landscapearchitecture-6.webp',
     },
     {
         title: 'Wall Cladding',
         desc: 'Our sandstone wall cladding transforms any surface into a stunning natural feature. Perfect for feature walls, retaining walls, and exterior facades with a timeless, earthy aesthetic.',
-        img: '/LandscapeArchitecture-3.jpg',
+        img: '/landscapearchitecture-3.webp',
     },
     {
         title: 'Retaining Walls',
         desc: 'Engineered for strength and beauty, our retaining wall blocks combine natural sandstone character with structural integrity, ideal for landscaping and commercial projects of any scale.',
-        img: '/LandscapeArchitecture-7.JPG',
+        img: '/landscapearchitecture-7.webp',
     },
 ];
 
@@ -75,12 +75,12 @@ const projects = [
     {
         num: '01',
         title: 'Barangaroo Reserve',
-        img: '/LandscapeArchitecture-9.jpg',
+        img: '/landscapearchitecture-9.webp',
     },
     {
         num: '02',
         title: 'Brisbane City Hall',
-        img: '/LandscapeArchitecture-4.png',
+        img: '/landscapearchitecture-4.webp',
     },
     {
         num: '03',
@@ -258,68 +258,7 @@ const LandscapeArchitecture = () => {
             <div className="la-container">
                 {/* Hero */}
                 <section className="la-hero">
-                    <div className="la-hero-overlay">
-                        <div className="la-hero-content">
-                            <h1>
-                                High Volume,
-                                <br />
-                                quality Australian
-                                <br />
-                                <span>sandstone</span>
-                            </h1>
-                            <p>
-                                Capricorn Sandstone Quarries Pty Ltd is one of the largest
-                                suppliers of Australian dimension sandstone to the Commercial,
-                                Export, Retaining, Residential &amp; Restoration markets nationally
-                                and internationally.
-                            </p>
-                            <button className="la-btn">FIND OUT MORE</button>
-                        </div>
-                    </div>
-                </section>
-
-                {/* Features */}
-                <section className="la-features">
-                    <FeatureCard
-                        icon={
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M3 3h8v8H3V3zm10 0h8v8h-8V3zM3 13h8v8H3v-8zm10 0h8v8h-8v-8z" />
-                            </svg>
-                        }
-                        label="Real, Natural<br/>Sandstone"
-                    />
-                    <FeatureCard
-                        icon={
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z" />
-                            </svg>
-                        }
-                        label="Australian Made<br/>(Stanwell, Qld)"
-                    />
-                    <FeatureCard
-                        icon={
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z" />
-                            </svg>
-                        }
-                        label="Honestly &amp;<br/>Ethically Produced"
-                    />
-                    <FeatureCard
-                        icon={
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
-                            </svg>
-                        }
-                        label="Health &amp; Safety<br/>are top priority"
-                    />
-                    <FeatureCard
-                        icon={
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c3.47.36 6.86-.34 9.42-2.8 3.56-3.44 4.05-9.14 4.05-9.14L17 8z" />
-                            </svg>
-                        }
-                        label="Environmentally<br/>Friendly"
-                    />
+                    <img src="/new-landscape-architecture-banner.webp" alt="" />
                 </section>
 
                 {/* Products Slider */}

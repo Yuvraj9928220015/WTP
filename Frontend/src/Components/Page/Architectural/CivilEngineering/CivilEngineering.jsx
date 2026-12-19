@@ -7,19 +7,19 @@ export default function CivilEngineering() {
             id: 1,
             title: "Precision in Structural Engineering",
             description: "At Sincere Architects, structural integrity is non-negotiable. Our civil engineering team applies advanced modeling techniques and rigorous material analysis to ensure that every structure stands the test of time. From high-rise buildings to large-scale commercial complexes, we combine traditional engineering wisdom with cutting-edge simulation tools to design resilient, earthquake-resistant, and future-proof foundations and superstructures. ",
-            image: "/Civil-Detail-1.jpg",
+            image: "/civil-detail-1.webp",
         },
         {
             id: 2,
             title: " Seamless Integration of Utilities and Infrastructure ",
             description: "We believe that true engineering excellence lies in the harmony between architecture and infrastructure. Our civil engineers work in tandem with MEP and architectural teams to ensure seamless integration of services—whether it's water drainage systems, electrical layouts, or vertical transportation shafts. This approach reduces rework, enhances efficiency, and optimizes space usage throughout the project lifecycle. ",
-            image: "/Civil-Detail-2.jpg",
+            image: "/civil-detail-2.webp",
         },
         {
             id: 3,
             title: "Commitment to Green and Sustainable Construction",
             description: "Our projects are designed not just to meet today’s needs but to preserve tomorrow’s resources. We prioritize the use of eco-friendly materials, rainwater harvesting systems, efficient waste management protocols, and solar-enabled solutions wherever applicable. Many of our developments adhere to IGBC and GRIHA green building standards, showcasing our leadership in sustainable civil engineering.",
-            image: "/Civil-Detail-3.jpg",
+            image: "/civil-detail-3.webp",
         },
         {
             id: 4,

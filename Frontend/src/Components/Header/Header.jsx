@@ -8,14 +8,14 @@ export default function Header() {
   const navigate = useNavigate();
 
   const slides = [
-    { image: "/Chambal-River-Front-Banner.jpeg", title: "Chambal River Front", link: "/chambal-riverFront" },
-    { image: "/Sustainability-City-Park-Kota.jpg", title: "City Park, Kota", link: "/CityPark" },
-    { image: "/New-17.png", title: "World Trade Park", link: "/WorldTradePark" },
-    { image: "/Patrika-Gate-Banner.jpeg", title: "Patrika Gate, Jaipur", link: "/PatrikaGate  " },
+    { image: "/chambal-river-front-banner.webp", title: "Chambal River Front", link: "/chambal-riverFront" },
+    { image: "/sustainability-city-park-kota.webp", title: "City Park, Kota", link: "/CityPark" },
+    { image: "/new-17.webp", title: "World Trade Park", link: "/WorldTradePark" },
+    { image: "/patrika-gate-banner.webp", title: "Patrika Gate, Jaipur", link: "/PatrikaGate  " },
     { image: "/torandwar.webp", title: "Toran Dwar, Jaipur", link: "/" },
-    { image: "/Heritage-banner.jpg", title: "Heritage Street, Amritsar", link: "/heritage" },
-    { image: "/Facade.jpg", title: "Shiv Vilas Hotel, Jaipur", link: "/" },
-    { image: "/IMG-20250820-WA0001.jpg", title: "Amar Jawan Jyoti Memorial", link: "/" },
+    { image: "/heritage-banner.webp", title: "Heritage Street, Amritsar", link: "/heritage" },
+    { image: "/facade.webp", title: "Shiv Vilas Hotel, Jaipur", link: "/" },
+    { image: "/img-20250820-wa0001.webp", title: "Amar Jawan Jyoti Memorial", link: "/" },
   ];
 
   const [currentSlide, setCurrentSlide] = useState(0);

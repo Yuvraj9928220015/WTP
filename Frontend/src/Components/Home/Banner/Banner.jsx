@@ -55,7 +55,7 @@ export default function Banner() {
                         {/* Slide 1 */}
                         <div className="banner-item">
                             <img
-                                src="/DSC_5087.jpg"
+                                src="/dsc_5087.webp"
                                 alt="Chambal River Front"
                                 className="banner-image"
                             />
@@ -82,7 +82,7 @@ export default function Banner() {
                         {/* Slide 2 */}
                         <div className="banner-item">
                             <img
-                                src="/CityPark-1.jpg"
+                                src="/citypark-1.webp"
                                 alt="City Park"
                                 className="banner-image"
                             />
@@ -109,7 +109,7 @@ export default function Banner() {
                         {/* Slide 3 */}
                         <div className="banner-item">
                             <img
-                                src="/IMG-20250820-WA0002.jpg"
+                                src="/img-20250820-wa0002.webp"
                                 alt="Arches"
                                 className="banner-image"
                             />
@@ -136,7 +136,7 @@ export default function Banner() {
                         {/* Slide 4 */}
                         <div className="banner-item">
                             <img
-                                src="/IMG-20250820-WA0004.jpg"
+                                src="/img-20250820-wa0004.webp"
                                 alt="World Trade Park"
                                 className="banner-image"
                             />
@@ -217,7 +217,7 @@ export default function Banner() {
                         {/* Slide 7 */}
                         <div className="banner-item">
                             <img
-                                src="/7(b).jpg"
+                                src="/7-b.webp"
                                 alt="Heritage Street"
                                 className="banner-image"
                             />
@@ -244,7 +244,7 @@ export default function Banner() {
                         {/* Slide 8 */}
                         <div className="banner-item">
                             <img
-                                src="/Facade.jpg"
+                                src="/facade.webp"
                                 alt="Shiv Vilas Hotel"
                                 className="banner-image"
                             />
@@ -271,7 +271,7 @@ export default function Banner() {
                         {/* Slide 9 */}
                         <div className="banner-item">
                             <img
-                                src="/IMG-20250820-WA0003.jpg"
+                                src="/img-20250820-wa0003.webp"
                                 alt="Vigyan Lodha Residence"
                                 className="banner-image"
                             />
@@ -298,7 +298,7 @@ export default function Banner() {
                         {/* Slide 10 */}
                         <div className="banner-item">
                             <img
-                                src="/IMG-20250820-WA0001.jpg"
+                                src="/img-20250820-wa0001.webp"
                                 alt="Amar Jwan Jyoti Memorial"
                                 className="banner-image"
                             />

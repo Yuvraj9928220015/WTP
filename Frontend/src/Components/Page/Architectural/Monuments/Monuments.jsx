@@ -7,16 +7,10 @@ export default function Monuments() {
                 {/* Header Section */}
                 <div className="monuments-header">
                     <img
-                        src="0001_1025.jpg"
+                        src="/new-monuments-banner.webp"
                         alt="Modern Architecture Interior Design"
                         className="header-image"
                     />
-                    <div className="header-overlay">
-                        <div className="header-content">
-                            <h1>Monuments</h1>
-                            <p>Explore the world's most breathtaking destinations and monuments</p>
-                        </div>
-                    </div>
                 </div>
 
                 {/* *** NEW MONUMENTS GRID 2 *** */}
@@ -43,7 +37,7 @@ export default function Monuments() {
 
                         <div className="collage-right-column">
                             <div className="collage-card">
-                                <img src="/New-16.png" alt="A tall, ancient stone tower against a blue sky" className="collage-image" />
+                                <img src="/new-16.webp" alt="A tall, ancient stone tower against a blue sky" className="collage-image" />
                                 <div className="card-overlay">
                                     <div className="card-content">
                                         <h2 className="destination-title">Patrika Gate, Jaipur</h2>

@@ -48,7 +48,7 @@ export default function Contact() {
 
             if (response.ok) {
                 setIsSubmitted(true);
-                console.log('✅ Form submitted successfully:', result);
+                console.log(' Form submitted successfully:', result);
 
                 setTimeout(() => {
                     setIsSubmitted(false);
@@ -75,7 +75,7 @@ export default function Contact() {
             <div className="contact-container">
                 <div className='Clients_container_image'>
                     <img
-                        src="/Sustainability-City-Park-Kota.jpg"
+                        src="/sustainability-city-park-kota.webp"
                         alt="Modern Architecture Interior Design"
                         loading="lazy"
                     />

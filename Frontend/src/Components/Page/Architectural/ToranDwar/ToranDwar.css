@@ -1,12 +1,619 @@
-.ToranDwar-Banner img {
-    width: 100%;
-    height: 100vh;
+/* ════════════════════════════════════════════════════
+   Google Fonts – Royal / Heritage Aesthetic
+════════════════════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* ════════════════════════════════════════════════════
+   CSS Variables
+════════════════════════════════════════════════════ */
+:root {
+    --gold: #b38f43;
+    --gold-light: #d4aa60;
+    --gold-dark: #8a6a25;
+    --dark-blue: #0b2545;
+    --text-body: #3a2a14;
+    --bg-parchment: #f4eae1;
+    --bg-warm-white: #fdf8f2;
+    --border-gold: #c9a55a;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
 }
 
-.ToranDwar img {
-    width: 100%;
+/* ════════════════════════════════════════════════════
+   Reset / Base
+════════════════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-.ToranDwar-Banner-2 img {
+/* ════════════════════════════════════════════════════
+   Outer Container
+════════════════════════════════════════════════════ */
+.toran-container {
     width: 100%;
+    background-color: var(--bg-parchment);
+    font-family: 'Philosopher', serif;
+    color: var(--text-body);
+}
+
+/* ════════════════════════════════════════════════════
+   Banner
+════════════════════════════════════════════════════ */
+.toran-banner img {
+    width: 100%;
+    height: auto;
+    min-height: 50vh;
+    object-fit: cover;
+    display: block;
+}
+
+/* ════════════════════════════════════════════════════
+   Infographic Wrapper
+════════════════════════════════════════════════════ */
+.infographic-wrapper {
+    position: relative;
+    margin: 24px auto 32px;
+    padding: 48px 40px 44px;
+    background: radial-gradient(ellipse at center, #fdf8f2 0%, #f4eae1 100%);
+}
+
+/* ── Decorative corner ornaments ── */
+.corner {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    border-color: var(--gold);
+    border-style: solid;
+}
+
+.corner-tl {
+    top: 12px;
+    left: 12px;
+    border-width: 3px 0 0 3px;
+}
+
+.corner-tr {
+    top: 12px;
+    right: 12px;
+    border-width: 3px 3px 0 0;
+}
+
+.corner-bl {
+    bottom: 12px;
+    left: 12px;
+    border-width: 0 0 3px 3px;
+}
+
+.corner-br {
+    bottom: 12px;
+    right: 12px;
+    border-width: 0 3px 3px 0;
+}
+
+/* ════════════════════════════════════════════════════
+   Header Rows (top & bottom)
+════════════════════════════════════════════════════ */
+.info-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.top-header-row {
+    align-items: center;
+}
+
+.bottom-header-row {
+    justify-content: space-around;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.header-spacer {
+    flex: 2.1;
+}
+
+.header-item {
+    flex: 1;
+    padding: 0px 30px;
+}
+
+.header-item.right-align {
+    text-align: right;
+}
+
+.header-title {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: var(--dark-blue);
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+}
+
+.header-title .ornament {
+    color: var(--gold);
+    font-size: 0.85em;
+}
+
+.header-sub {
+    font-family: 'Philosopher', serif;
+    font-size: 21px;
+    color: var(--gold-dark);
+    font-weight: 500;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+/* ════════════════════════════════════════════════════
+   TOP FEATURES GRID  (3 columns)
+════════════════════════════════════════════════════ */
+.top-features-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.6fr;
+    gap: 16px;
+    align-items: stretch;
+    margin-bottom: 0;
+}
+
+/* ════════════════════════════════════════════════════
+   ORNAMENTAL DIVIDER
+════════════════════════════════════════════════════ */
+.ornamental-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 32px 0 28px;
+}
+
+.ornamental-divider .divider-line {
+    flex: 1;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    display: block;
+}
+
+.ornamental-divider .divider-diamond {
+    color: var(--gold);
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* ════════════════════════════════════════════════════
+   FEATURE CARDS – shared styles (top grid)
+════════════════════════════════════════════════════ */
+.feature-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 3px;
+    overflow: hidden;
+    background: #fff;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-3px);
+}
+
+.img-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    flex: 1 1 auto;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.feature-card:hover .img-wrapper img {
+    transform: scale(1.04);
+}
+
+.collage-strip-sec {
+    padding-top: 70px;
+}
+
+.card-label {
+    display: block;
+    text-align: center;
+    background-color: #fff;
+    color: var(--text-body);
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 6px 9px;
+    border-top: 2px solid var(--border-gold);
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+}
+
+/* ── RIGHT stack (top-right): two images stacked vertically ── */
+.card-right-stack {
+    gap: 0;
+}
+
+.card-right-stack .img-wrapper {
+    flex: 1 1 60%;
+}
+
+.card-right-stack .chhatri-img {
+    flex: 1 1 40%;
+    border-top: 2px solid var(--border-gold);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-right-stack .chhatri-img img {
+    flex: 1;
+}
+
+.inline-label {
+    border-top: 2px solid var(--border-gold);
+}
+
+.card-main-gate .img-wrapper {
+    min-height: 340px;
+}
+
+.card-historical .img-wrapper {
+    min-height: 340px;
+}
+
+.collage-strip {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.Toran-collage-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.Toran-collage-card:hover {
+    transform: translateY(-4px);
+    z-index: 2;
+}
+
+/* Flex width variants */
+.Toran-collage-card--sm {
+    flex: 1.1;
+}
+
+.Toran-collage-card--md {
+    flex: 1.87;
+}
+
+.Toran-collage-card--tall {
+    flex: 0.85;
+}
+
+/* ── Image wrapper ── */
+.collage-img-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.collage-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.Toran-collage-card:hover .collage-img-wrap img {
+    transform: scale(1.05);
+}
+
+/* ── Dark gradient overlay at TOP of each image ── */
+.collage-overlay-top {
+    padding: 12px 12px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    text-align: center;
+    pointer-events: none;
+}
+
+.collage-strip-sec-content {
+    padding: 50px 0px;
+}
+
+.collage-strip-sec-content-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 36px;
+}
+
+.collage-strip-sec-line {
+    width: 200px;
+    height: 1px;
+    background-color: #0b2545;
+}
+
+.collage-strip-sec-content-des {
+    font-size: 23px;
+    text-align: center;
+    font-family: serif;
+}
+
+/* Header tag text on image */
+.collage-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    line-height: 1.3;
+}
+
+/* Sub-text on image */
+.collage-sub {
+    font-family: 'Philosopher', serif;
+    font-size: 20px;
+    line-height: 1.3;
+}
+
+/* ── Bottom label bar under each image ── */
+.collage-bottom-label {
+    display: block;
+    text-align: center;
+    background: #fdf8f2;
+    color: var(--text-body);
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 8px 6px 9px;
+    border-top: 2px solid var(--border-gold);
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+/* ════════════════════════════════════════════════════
+   RESPONSIVE – Tablet (≤1100px)
+════════════════════════════════════════════════════ */
+@media (max-width: 1100px) {
+    .infographic-wrapper {
+        padding: 36px 28px 36px;
+        margin: 16px 16px 24px;
+    }
+
+    /* Top grid – rearrange to 2 cols */
+    .top-features-grid {
+        grid-template-columns: 1fr 1.6fr;
+    }
+
+    .card-historical {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+    }
+
+    .card-main-gate {
+        grid-column: 1 / 3;
+        grid-row: 1 / 2;
+    }
+
+    .card-right-stack {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+    }
+
+    .header-spacer {
+        display: none;
+    }
+
+    .info-header-row.top-header-row {
+        justify-content: space-between;
+    }
+
+    .header-title {
+        font-size: 1.2rem;
+    }
+
+    /* Collage strip heights */
+    .Toran-collage-card--sm .collage-img-wrap {
+        height: 185px;
+    }
+
+    .Toran-collage-card--md .collage-img-wrap {
+        height: 185px;
+    }
+
+    .Toran-collage-card--tall .collage-img-wrap {
+        height: 280px;
+    }
+
+    .collage-tag {
+        font-size: 0.72rem;
+    }
+
+    .collage-sub {
+        font-size: 0.66rem;
+    }
+}
+
+/* ════════════════════════════════════════════════════
+   RESPONSIVE – Mobile (≤768px)
+════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+    .infographic-wrapper {
+        padding: 22px 14px 24px;
+        margin: 12px 10px 20px;
+    }
+
+    .corner {
+        width: 18px;
+        height: 18px;
+    }
+
+    /* Top grid – single column */
+    .top-features-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .card-historical,
+    .card-main-gate,
+    .card-right-stack {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .card-right-stack {
+        flex-direction: row;
+        height: 200px;
+    }
+
+    .card-right-stack .img-wrapper {
+        flex: 1 1 50%;
+    }
+
+    .card-right-stack .chhatri-img {
+        border-top: none;
+        border-left: 2px solid var(--border-gold);
+    }
+
+    .info-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 16px;
+    }
+
+    .top-header-row {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .header-item.right-align {
+        text-align: left;
+    }
+
+    .header-spacer {
+        display: none;
+    }
+
+    .header-title {
+        font-size: 1.1rem;
+    }
+
+    .header-sub {
+        font-size: 0.85rem;
+    }
+
+    .card-label {
+        font-size: 0.78rem;
+        padding: 7px 5px;
+    }
+
+    .card-main-gate .img-wrapper {
+        min-height: 220px;
+    }
+
+    .card-historical .img-wrapper {
+        min-height: 200px;
+    }
+
+    /* Collage strip – wrap to 2×2 + full-width tall */
+    .collage-strip {
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .Toran-collage-card--sm,
+    .Toran-collage-card--md {
+        flex: 1 1 calc(50% - 4px);
+    }
+
+    .Toran-collage-card--tall {
+        flex: 1 1 100%;
+        transform: none !important;
+        /* no hover lift when full-width */
+    }
+
+    .Toran-collage-card--sm .collage-img-wrap {
+        height: 155px;
+    }
+
+    .Toran-collage-card--md .collage-img-wrap {
+        height: 155px;
+    }
+
+    .Toran-collage-card--tall .collage-img-wrap {
+        height: 210px;
+    }
+
+    .collage-tag {
+        font-size: 0.68rem;
+    }
+
+    .collage-sub {
+        font-size: 0.62rem;
+    }
+
+    .collage-bottom-label {
+        font-size: 0.72rem;
+        padding: 6px 4px 7px;
+    }
+}
+
+/* ════════════════════════════════════════════════════
+   RESPONSIVE – Small Mobile (≤480px)
+════════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+    .toran-banner img {
+        min-height: 30vh;
+    }
+
+    .infographic-wrapper {
+        padding: 16px 10px 18px;
+        margin: 8px;
+    }
+
+    .header-title {
+        font-size: 0.98rem;
+    }
+
+    .header-sub {
+        font-size: 0.80rem;
+    }
+
+    /* Single column collage on very small screens */
+    .Toran-collage-card--sm,
+    .Toran-collage-card--md {
+        flex: 1 1 100%;
+    }
+
+    .Toran-collage-card--sm .collage-img-wrap,
+    .Toran-collage-card--md .collage-img-wrap {
+        height: 175px;
+    }
+
+    .Toran-collage-card--tall .collage-img-wrap {
+        height: 195px;
+    }
 }

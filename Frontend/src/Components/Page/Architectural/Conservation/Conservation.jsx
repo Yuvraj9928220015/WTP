@@ -8,15 +8,10 @@ export default function Conservation() {
                     {/* Hero Section */}
                     <div className='About_container_image'>
                         <img
-                            src="/New-39.jpeg"
+                            src="/new-conservation-architecture-banner.webp"
                             alt="Modern Architecture Interior Design"
                             loading="lazy"
                         />
-                        <div className="image_overlay">
-                            <div className="overlay_content">
-                                <h1>Conservation Architecture</h1>
-                            </div>
-                        </div>
                     </div>
 
                     {/* Conservation Section */}
@@ -29,7 +24,7 @@ export default function Conservation() {
                                 <div className="conservation-col-left">
                                     <div className="conservation-image-container">
                                         <img
-                                            src="/New-42.jpeg"
+                                            src="/new-42.webp"
                                             alt="Conservation Project"
                                         />
                                         <div className="conservation-overlay-card">
@@ -77,7 +72,7 @@ export default function Conservation() {
                                 <div className="conservation-col-left">
                                     <div className="conservation-image-container">
                                         <img
-                                            src="/New-40.jpeg"
+                                            src="/new-40.webp"
                                             alt="Conservation Project"
                                         />
                                     </div>
@@ -94,7 +89,7 @@ export default function Conservation() {
                                 <div className="conservation-col-left">
                                     <div className="conservation-image-container">
                                         <img
-                                            src="/Conservation-3.jpg"
+                                            src="/conservation-3.webp"
                                             alt="Conservation Project"
                                         />
                                     </div>
@@ -127,7 +122,7 @@ export default function Conservation() {
                                 <div className="slider-track">
                                     <div className="conservation-slider-item">
                                         <div className="conservation-slider-image">
-                                            <img src="/New-42.jpeg" alt="Modern House" />
+                                            <img src="/new-42.webp" alt="Modern House" />
                                         </div>
                                         <div className="conservation-slider-content">
                                             <h3>Authenticity in Restoration</h3>
@@ -150,7 +145,7 @@ export default function Conservation() {
                                     </div>
                                     <div className="conservation-slider-item">
                                         <div className="conservation-slider-image">
-                                            <img src="/New-41.jpeg" alt="Sustainable Architecture" />
+                                            <img src="/new-41.webp" alt="Sustainable Architecture" />
                                         </div>
                                         <div className="conservation-slider-content">
                                             <h3>Attention to Detail </h3>
@@ -161,7 +156,7 @@ export default function Conservation() {
                                     </div>
                                     <div className="conservation-slider-item">
                                         <div className="conservation-slider-image">
-                                            <img src="/conservation-7.jpg" alt="Modern Interior" />
+                                            <img src="/conservation-7.webp" alt="Modern Interior" />
                                         </div>
                                         <div className="conservation-slider-content">
                                             <h3>Cultural & Historical Sensitivity</h3>

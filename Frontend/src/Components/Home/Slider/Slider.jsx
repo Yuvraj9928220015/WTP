@@ -6,42 +6,42 @@ import './Slider.css';
 
 const slides = [
     {
-        src: '/Chambal-River-Front.png',
+        src: '/chambal-river-front.webp',
         alt: 'Chambal River Front Project',
         topText: 'Chambal River Front',
         bottomText: 'Indias grandest riverfront development',
         link: '/chambal-riverFront'
     },
     {
-        src: '/New-13.png',
+        src: '/new-13.webp',
         alt: 'World Trade Park, Jaipur Project',
         topText: 'World Trade Park, Jaipur',
         bottomText: 'Indias most iconic retail landmark.',
         link: '/WorldTradePark'
     },
     {
-        src: '/New-2.png',
+        src: '/new-2.webp',
         alt: 'City Development, Kota Project',
         topText: 'City Development, Kota',
         bottomText: 'A Visionary Urban Transformation',
         link: '/CityPark'
     },
     {
-        src: '/New-3.jpeg',
+        src: '/new-3.webp',
         alt: 'Lodha Residence, Jaipur Project',
         topText: 'Lodha Residence, Jaipur',
         bottomText: 'An Epitome of Luxury Living',
         link: ''
     },
     {
-        src: '/Picture2.png',
+        src: '/picture2.webp',
         alt: 'Amar Jawan Jyoti Memorial, Jaipur Project',
         topText: 'Amar Jawan Jyoti Memorial, Jaipur',
         bottomText: 'A Tribute Cast in Stone',
         link: ''
     },
     {
-        src: '/V02.jpg',
+        src: '/v02.webp',
         alt: 'IPD Tower, SMS Hospital Project',
         topText: 'IPD Tower, SMS Hospital',
         bottomText: 'Indias Tallest Hospital',

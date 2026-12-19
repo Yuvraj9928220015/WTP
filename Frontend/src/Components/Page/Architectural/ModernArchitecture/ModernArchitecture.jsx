@@ -2,86 +2,102 @@ import React, { useState, useEffect, useRef } from 'react';
 import { ArrowRight, Clock, MapPin, Phone, Users, Maximize2, Star, ChevronLeft, ChevronRight, Menu, X, Facebook, Twitter, Instagram, Youtube, Rss, Mail } from 'lucide-react';
 import "./ModernArchitecture.css";
 
-// ── DATA ──
-
-const rooms = [
+const projectBlocks = [
     {
-        id: 1,
-        badge: "ONLY 2 ROOMS LEFT",
-        image: "/ModernArchitecture-4.jpg",
-        guests: 2,
-        size: 30,
-        title: "STANDARD ROOM",
-        desc: "Most hotels and major hospitality companies have set industry standards to classify hotel types. An upscale full-service hotel facility offers luxury...",
-        price: 29,
+        sectionId: "rooms-1",
+        luxuryId: "about",
+        roomsTitle: "Residential Projects",
+        rooms: [
+            {
+                id: 1,
+                image: "/modern-architecture-new-image-11.webp",
+                price: 29,
+            },
+            {
+                id: 2,
+                image: "/modern-architecture-new-image-12.webp",
+                price: 39,
+            },
+            {
+                id: 3,
+                image: "/modern-architecture-new-image-14.webp",
+                price: 49,
+            },
+        ],
+        luxury: {
+            img1: "/modern-architecture-new-image-13.webp",
+            img2: "/modern-architecture-new-image-15.webp",
+            title: "Spaces Designed Around Life",
+            desc: "Homes that balance contemporary aesthetics with comfort, privacy and a strong connection to their surroundings. Our residential architecture focuses on creating refined, functional spaces shaped by natural light, proportion and everyday living. Each project is conceived as a distinctive response to its site, lifestyle and context",
+        },
     },
     {
-        id: 2,
-        badge: "ONLY 1 ROOM LEFT",
-        image: "/ModernArchitecture-1.jpg",
-        guests: 2,
-        size: 35,
-        title: "DELUXE ROOM",
-        desc: "Most hotels and major hospitality companies have set industry standards to classify hotel types. An upscale full-service hotel facility offers luxury...",
-        price: 39,
+        sectionId: "rooms-2",
+        luxuryId: "about-2",
+        roomsTitle: "Commercial Projects",
+        rooms: [
+            {
+                id: 4,
+                image: "/modern-architecture-new-image-1.webp",
+                price: 29,
+            },
+            {
+                id: 5,
+                image: "/modern-architecture-new-image-3.webp",
+                price: 39,
+            },
+            {
+                id: 6,
+                image: "/modern-architecture-new-image-5.webp",
+                price: 49,
+            },
+        ],
+        luxury: {
+            img1: "/modern-architecture-new-image-2.webp",
+            img2: "/modern-architecture-new-image-4.webp",
+            title: "Architecture That Drives Experience",
+            desc: "Dynamic environments designed to strengthen identity, performance and interaction. From workplaces and retail destinations to large-scale commercial developments, our approach combines efficient planning with a strong architectural presence. The result is contemporary architecture that is purposeful, adaptable and memorable.",
+        },
     },
     {
-        id: 3,
-        badge: "ONLY 3 ROOMS LEFT",
-        image: "/ModernArchitecture-3.jpg",
-        guests: 2,
-        size: 40,
-        title: "PREMIER ROOM",
-        desc: "Most hotels and major hospitality companies have set industry standards to classify hotel types. An upscale full-service hotel facility offers luxury...",
-        price: 49,
+        sectionId: "rooms-3",
+        luxuryId: "about-3",
+        roomsTitle: "Public & Cultural Projects",
+        rooms: [
+            {
+                id: 7,
+                image: "/modern-architecture-new-image-6.webp",
+                price: 29,
+            },
+            {
+                id: 8,
+                image: "/modern-architecture-new-image-7.webp",
+                price: 39,
+            },
+            {
+                id: 9,
+                image: "/modern-architecture-new-image-10.webp",
+                price: 49,
+            },
+        ],
+        luxury: {
+            img1: "/modern-architecture-new-image-9.webp",
+            img2: "/modernarchitecture-new-6.webp",
+            title: "Public & Cultural Projects",
+            desc: "Spaces that connect communities, culture and collective experience Our public and cultural projects are designed with a sense of identity, accessibility and permanence. Architecture becomes a medium to celebrate context, encourage interaction and create meaningful landmarks for the city.",
+        },
     },
 ];
-
-const testimonials = [
-    {
-        id: 1,
-        quote: "They were extremely accommodating and allowed us to check in early at like 10am. We got to hotel super early and I didn't wanna wait. So this was a big plus.",
-        author: "Doretta Mccourtney",
-        role: "Customer",
-    },
-    {
-        id: 2,
-        quote: "An absolutely breathtaking experience. The attention to detail in every corner of the hotel reflects true architectural mastery. The spaces were designed to make you feel at home yet in awe.",
-        author: "Rajiv Sharma",
-        role: "Business Traveler",
-    },
-    {
-        id: 3,
-        quote: "From the moment we arrived, every detail was perfect. The architectural design created an ambiance unlike any other. We will definitely be returning next year.",
-        author: "Priya Mehta",
-        role: "Leisure Guest",
-    },
-];
-
-// ── COMPONENT ──
 
 export default function ModernArchitecture() {
     const [menuOpen, setMenuOpen] = useState(false);
     const [activeTestimonial, setActiveTestimonial] = useState(0);
     const [scrolled, setScrolled] = useState(false);
-
-    // Scroll listener for sticky nav
     useEffect(() => {
         const onScroll = () => setScrolled(window.scrollY > 60);
         window.addEventListener('scroll', onScroll);
         return () => window.removeEventListener('scroll', onScroll);
     }, []);
-
-    // Auto-rotate testimonials
-    useEffect(() => {
-        const t = setInterval(() => {
-            setActiveTestimonial(prev => (prev + 1) % testimonials.length);
-        }, 5000);
-        return () => clearInterval(t);
-    }, []);
-
-    const prevTestimonial = () => setActiveTestimonial(p => (p - 1 + testimonials.length) % testimonials.length);
-    const nextTestimonial = () => setActiveTestimonial(p => (p + 1) % testimonials.length);
 
     return (
         <>
@@ -89,7 +105,7 @@ export default function ModernArchitecture() {
 
                 {/* ── HERO ── */}
                 <section className="sh-hero" id="home">
-                    <img src="/Slider-2.jpg" alt="Modern Architecture Interior" className="sh-hero__img" />
+                    <img src="/slider-2.webp" alt="Modern Architecture Interior" className="sh-hero__img" />
                     <div className="sh-hero__overlay" />
                     <div className="sh-hero__content">
                         <p className="sh-hero__eyebrow">Architecture Studio</p>
@@ -128,86 +144,51 @@ export default function ModernArchitecture() {
                     </div>
                 </div>
 
-                {/* ── OUR ROOMS / PROJECTS ── */}
-                <section className="sh-rooms" id="rooms">
-                    <div className="sh-rooms__bg" />
-                    <div className="sh-rooms__inner">
-                        <h2 className="sh-rooms__title">Our Projects</h2>
-                        <div className="sh-rooms__grid">
-                            {rooms.map((room, i) => (
-                                <div className="sh-room-card" key={room.id} style={{ animationDelay: `${i * 0.15}s` }}>
-                                    <div className="sh-room-card__img-wrap">
-                                        {/* <span className="sh-room-card__badge">{room.badge}</span> */}
-                                        <img src={room.image} alt={room.title} className="sh-room-card__img" />
+                {/* ── OUR PROJECTS + LUXURY BLOCK — REPEATED 4 TIMES ── */}
+                {projectBlocks.map((block, blockIndex) => (
+                    <React.Fragment key={block.sectionId}>
+
+                        {/* ── OUR ROOMS / PROJECTS ── */}
+                        <section className="sh-rooms" id={block.sectionId}>
+                            <div className="sh-rooms__bg" />
+                            <div className="sh-rooms__inner">
+                                <h2 className="sh-rooms__title">{block.roomsTitle}</h2>
+                                <div className="sh-rooms__grid">
+                                    {block.rooms.map((room, i) => (
+                                        <div className="sh-room-card" key={room.id} style={{ animationDelay: `${i * 0.15}s` }}>
+                                            <div className="sh-room-card__img-wrap">
+                                                <img src={room.image} alt={room.title} className="sh-room-card__img" />
+                                            </div>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        </section>
+
+                        {/* ── LUXURY BANNER ── */}
+                        <div className="sh-luxury-container">
+                            <section className="sh-luxury" id={block.luxuryId}>
+                                <div className="sh-luxury__images">
+                                    <div className="sh-luxury__img-wrap sh-luxury__img-wrap--1">
+                                        <img src={block.luxury.img1} alt="Luxury space 1" />
                                     </div>
-                                    <div className="sh-room-card__body">
-                                        <h3 className="sh-room-card__title">{room.title}</h3>
-                                        <p className="sh-room-card__desc">{room.desc}</p>
-                                        <a href="#contact" className="sh-room-card__cta">
-                                            BOOK NOW FOR ${room.price} <ArrowRight size={13} />
-                                        </a>
+                                    <div className="sh-luxury__img-wrap sh-luxury__img-wrap--2">
+                                        <img src={block.luxury.img2} alt="Luxury space 2" />
                                     </div>
                                 </div>
-                            ))}
+                                <div className="sh-luxury__text">
+                                    <h2 className="sh-luxury__title">{block.luxury.title}</h2>
+                                    <div className="sh-luxury__divider" />
+                                    <p className="sh-luxury__desc">{block.luxury.desc}</p>
+                                    <a href="#contact" className="sh-luxury__cta">
+                                        BOOK CONSULTATION <ArrowRight size={14} />
+                                    </a>
+                                </div>
+                            </section>
                         </div>
-                    </div>
-                </section>
 
-                {/* ── LUXURY BANNER ── */}
-                <div className="sh-luxury-container">
-                    <section className="sh-luxury" id="about">
-                        <div className="sh-luxury__images">
-                            <div className="sh-luxury__img-wrap sh-luxury__img-wrap--1">
-                                <img src="/Slider-2.jpg" alt="Luxury space 1" />
-                            </div>
-                            <div className="sh-luxury__img-wrap sh-luxury__img-wrap--2">
-                                <img src="/ModernArchitecture-1.jpg" alt="Luxury space 2" />
-                            </div>
-                        </div>
-                        <div className="sh-luxury__text">
-                            <h2 className="sh-luxury__title">The Architecture Experience You'll Remember</h2>
-                            <div className="sh-luxury__divider" />
-                            <p className="sh-luxury__desc">
-                                Every space we create is a story — told through light, material, and proportion. We believe great architecture isn't just seen; it's felt in the way a room makes you breathe easier and inspires you to create. Our work blends functionality with timeless elegance.
-                            </p>
-                            <a href="#contact" className="sh-luxury__cta">
-                                BOOK CONSULTATION <ArrowRight size={14} />
-                            </a>
-                        </div>
-                    </section>
-                </div>
-
-                {/* ── TESTIMONIALS ── */}
-                <section className="sh-testimonials" id="testimonials">
-                    <div className="sh-testimonials__bg" />
-                    <div className="sh-testimonials__inner">
-                        <h2 className="sh-testimonials__heading">Testimonials</h2>
-                        <div className="sh-testimonials__slider">
-                            <div className="sh-testimonials__quote-icon">"</div>
-                            <blockquote className="sh-testimonials__quote" key={activeTestimonial}>
-                                {testimonials[activeTestimonial].quote}
-                            </blockquote>
-                            <p className="sh-testimonials__author">
-                                {testimonials[activeTestimonial].author},&nbsp;
-                                <span>{testimonials[activeTestimonial].role}</span>
-                            </p>
-                            <div className="sh-testimonials__dots">
-                                {testimonials.map((_, i) => (
-                                    <button
-                                        key={i}
-                                        className={`sh-testimonials__dot ${i === activeTestimonial ? 'is-active' : ''}`}
-                                        onClick={() => setActiveTestimonial(i)}
-                                        aria-label={`Testimonial ${i + 1}`}
-                                    />
-                                ))}
-                            </div>
-                            <div className="sh-testimonials__arrows">
-                                <button className="sh-testimonials__arrow" onClick={prevTestimonial} aria-label="Previous"><ChevronLeft size={18} /></button>
-                                <button className="sh-testimonials__arrow" onClick={nextTestimonial} aria-label="Next"><ChevronRight size={18} /></button>
-                            </div>
-                        </div>
-                    </div>
-                </section>
+                    </React.Fragment>
+                ))}
 
                 {/* ── FOOTER ──*/}
 

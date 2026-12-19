@@ -50,7 +50,7 @@ export default function UrbanDevelopment() {
         <>
             <div className="UrbanDevelopment-container">
 
-                {/* ======================== First Section: Commercial Projects ======================== */}
+                {/* ==== First Section: Commercial Projects ==== */}
                 <div className="kota-card" ref={section1Ref} data-section="section1">
                     <div className="typing">
                         <div className={`Typing-Animation ${visibleSections.section1 ? 'animate' : ''}`}>
@@ -69,8 +69,8 @@ export default function UrbanDevelopment() {
                 <div data-aos="fade-up" className="urban-grid-container mt-4">
                     <div className="urban-grid-section">
                         <div data-aos="fade-right" className="kota-section">
-                            <div className="picture-card hover-effect" onClick={() => handleImageClick('/New-13.png')}>
-                                <img src="/New-13.png" alt="Kota Urban Development" className="urban-image" />
+                            <div className="picture-card hover-effect" onClick={() => handleImageClick('/new-13.webp')}>
+                                <img src="/new-13.webp" alt="Kota Urban Development" className="urban-image" />
                                 <div className="hover-overlay">
                                     <div className="hover-text">
                                         <h4>World Trade Park</h4>
@@ -86,8 +86,8 @@ export default function UrbanDevelopment() {
                             </div>
                         </div>
 
-                        <div data-aos="fade-left" className="picture-card large hover-effect" onClick={() => handleImageClick('/VRBcommercial.jpeg')}>
-                            <img src="/VRBcommercial.jpeg" alt="Urban Development Project" className="urban-image" />
+                        <div data-aos="fade-left" className="picture-card large hover-effect" onClick={() => handleImageClick('/vrbcommercial.webp')}>
+                            <img src="/vrbcommercial.webp" alt="Urban Development Project" className="urban-image" />
                             <div className="hover-overlay">
                                 <div className="hover-text">
                                     <h4>VRB Group – Commercial Building</h4>
@@ -100,8 +100,8 @@ export default function UrbanDevelopment() {
                         </div>
                     </div>
 
-                    <div data-aos="zoom-in-up" id="Omaxe-picture-card" className="picture-card large hover-effect" onClick={() => handleImageClick('/Commercial-Projects-1.jpeg')}>
-                        <img src="/Commercial-Projects-1.jpeg" alt="Urban Development Vision" className="urban-image" />
+                    <div data-aos="zoom-in-up" id="Omaxe-picture-card" className="picture-card large hover-effect" onClick={() => handleImageClick('/home-page-new-7.webp')}>
+                        <img src="/home-page-new-7.webp" alt="Urban Development Vision" className="urban-image" />
                         <div className="hover-overlay">
                             <div className="hover-text">
                                 <h4>Omaxe Chowk, Chandni Chowk, Delhi</h4>
@@ -115,9 +115,9 @@ export default function UrbanDevelopment() {
                     </div>
                 </div>
 
-                {/* ======================== Second Section: Temples & Shrines ======================== */}
+                {/* ==== Second Section: Temples & Shrines ==== */}
                 <div data-aos="fade-up" className="row project-row">
-                    {/* ✅ FIXED: section2Ref sirf yahan hai — Temples ke liye */}
+                    {/* FIXED: section2Ref sirf yahan hai — Temples ke liye */}
                     <div className="mb-4 section-header" ref={section2Ref} data-section="section2">
                         <div className="typing">
                             <div className={`Typing-Animation ${visibleSections.section2 ? 'animate' : ''}`}>
@@ -135,9 +135,9 @@ export default function UrbanDevelopment() {
                     </div>
 
                     <div data-aos="zoom-in" className="col-lg-4 col-md-12 mt-5">
-                        <div className="project-card" onClick={() => handleImageClick('/Khole-ke-hanuman-Ji1.jpeg')}>
+                        <div className="project-card" onClick={() => handleImageClick('/home-page-new-3.webp')}>
                             <div id='Section-image-container' className="image-container">
-                                <img src="/Khole-ke-hanuman-Ji1.jpeg" alt="Commercial Project" loading="lazy" />
+                                <img src="/home-page-new-3.webp" alt="Commercial Project" loading="lazy" />
                                 <div className="overlay">
                                     <div className="overlay-content">
                                         <h3>Khole Ke Hanuman Ji Temple, Jaipur</h3>
@@ -157,9 +157,9 @@ export default function UrbanDevelopment() {
                     <div className="col-lg-8 col-md-12 mt-5">
                         <div className="row h-100">
                             <div data-aos="zoom-out" className="col-lg-6 col-md-6 col-sm-12">
-                                <div className="project-card" onClick={() => handleImageClick('/New-14.png')}>
+                                <div className="project-card" onClick={() => handleImageClick('/home-page-new-6.webp')}>
                                     <div id='Section-image-container' className="image-container">
-                                        <img src="/New-14.png" alt="Omex Chok" loading="lazy" />
+                                        <img src="/home-page-new-6.webp" alt="Omex Chok" loading="lazy" />
                                         <div className="overlay">
                                             <div className="overlay-content">
                                                 <h3>Krishna Statue, Nathdwara</h3>
@@ -177,9 +177,9 @@ export default function UrbanDevelopment() {
                             </div>
 
                             <div data-aos="zoom-out-down" className="col-lg-6 col-md-6 col-sm-12">
-                                <div className="project-card" onClick={() => handleImageClick('/New-15.png')}>
+                                <div className="project-card" onClick={() => handleImageClick('/new-15.webp')}>
                                     <div id='Section-image-container' className="image-container">
-                                        <img src="/New-15.png" alt="Rajasthali Resort" loading="lazy" />
+                                        <img src="/new-15.webp" alt="Rajasthali Resort" loading="lazy" />
                                         <div className="overlay">
                                             <div className="overlay-content">
                                                 <h3>Tulasi Van</h3>
@@ -197,9 +197,9 @@ export default function UrbanDevelopment() {
                         </div>
                     </div>
 
-                    {/* ======================== Third Section: Medical Infrastructure ======================== */}
+                    {/* ==== Third Section: Medical Infrastructure ==== */}
                     <div className="row project-row">
-                        {/* ✅ FIXED: section3Ref aur data-section="section3" — Medical ke liye alag */}
+                        {/* FIXED: section3Ref aur data-section="section3" — Medical ke liye alag */}
                         <div className="mb-4 section-header" ref={section3Ref} data-section="section3">
                             <div className="typing">
                                 <div className={`Typing-Animation ${visibleSections.section3 ? 'animate' : ''}`}>
@@ -215,9 +215,9 @@ export default function UrbanDevelopment() {
                         </div>
 
                         <div data-aos="fade-right" className="col-lg-6 col-md-12">
-                            <div className="project-card" onClick={() => handleImageClick('/IPD-image.jpeg')}>
+                            <div className="project-card" onClick={() => handleImageClick('/ipd-image.webp')}>
                                 <div id='Section-image-container' className="image-container">
-                                    <img src="/IPD-image.jpeg" alt="Commercial Project" loading="lazy" />
+                                    <img src="/ipd-image.webp" alt="Commercial Project" loading="lazy" />
                                     <div className="overlay">
                                         <div className="overlay-content">
                                             <h3>IPD Tower</h3>
@@ -236,9 +236,9 @@ export default function UrbanDevelopment() {
                         <div data-aos="fade-left" className="col-lg-6 col-md-12">
                             <div data-aos="zoom-out-left" className="row h-100">
                                 <div className="col-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/05_ EHCC.jpeg')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/home-page-new-2.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/05_ EHCC.jpeg" alt="WTP Project" loading="lazy" />
+                                            <img src="/home-page-new-2.webp" alt="WTP Project" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>EHCC Hospital</h3>
@@ -252,9 +252,9 @@ export default function UrbanDevelopment() {
                                     </div>
                                 </div>
                                 <div data-aos="zoom-out-left" className="col-lg-12 col-md-12 col-sm-12">
-                                    <div className="project-card" onClick={() => handleImageClick('/RHL-2.jpeg')}>
+                                    <div className="project-card" onClick={() => handleImageClick('/rhl-2.webp')}>
                                         <div id='Section-image-container' className="image-container">
-                                            <img src="/RHL-2.jpeg" alt="Omex Chok" loading="lazy" />
+                                            <img src="/rhl-2.webp" alt="Omex Chok" loading="lazy" />
                                             <div className="overlay">
                                                 <div className="overlay-content">
                                                     <h3>RHL Hospital</h3>
@@ -272,12 +272,12 @@ export default function UrbanDevelopment() {
                             </div>
                         </div>
                     </div>
-                    {/* ======================== End of Medical Infrastructure ======================== */}
+                    {/* ==== End of Medical Infrastructure ==== */}
 
                 </div>
             </div>
 
-            {/* ======================== Modal ======================== */}
+            {/* ==== Modal ==== */}
             {modalImage && (
                 <div className="modal-backdrop" onClick={handleCloseModal}>
                     <button className="modal-close-button" onClick={handleCloseModal} aria-label="Close modal">

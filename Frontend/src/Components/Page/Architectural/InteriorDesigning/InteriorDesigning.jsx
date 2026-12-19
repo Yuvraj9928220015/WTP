@@ -7,17 +7,11 @@ export default function InteriorDesigning() {
             {/* ====== 1. BANNER SECTION ====== */}
             <header className='heroContainer'>
                 <img
-                    src="IMG_20211011_155233.JPG"
+                    src="/interior-designing-banner.webp"
                     alt="Modern Architecture Interior Design"
                     loading="lazy"
                     className="bannerImage"
                 />
-                <div className="imageOverlay">
-                    <div className="overlayContent">
-                        <h1 className="overlayTitle">Interior Designing</h1>
-                        <p className="overlaySubtitle">Immersive experiences</p>
-                    </div>
-                </div>
             </header>
 
             <main className="pageContainer">

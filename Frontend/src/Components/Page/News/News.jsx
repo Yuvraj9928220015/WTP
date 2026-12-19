@@ -8,93 +8,93 @@ export default function News() {
             id: 1,
             title: "Latest Updates",
             images: [
-                `/News-A1.jpg`,
-                `/News-A2.jpg`,
-                `/News-A3.jpg`,
-                `/News-A4.jpg`,
-                `/News-A5.jpg`
+                `/news-a1.webp`,
+                `/news-a2.webp`,
+                `/news-a3.webp`,
+                `/news-a4.webp`,
+                `/news-a5.webp`
             ]
         },
         {
             id: 2,
             title: "Featured Stories",
             images: [
-                `/News-B1.jpg`,
-                `/News-B2.jpg`,
-                `/News-B3.jpg`,
-                `/News-B4.jpg`,
-                `/News-B5.jpg`
+                `/news-b1.webp`,
+                `/news-b2.webp`,
+                `/news-b3.webp`,
+                `/news-b4.webp`,
+                `/news-b5.webp`
             ]
         },
         {
             id: 3,
             title: "Special Coverage",
             images: [
-                `/News-C1.jpg`,
-                `/News-C2.jpg`
+                `/news-c1.webp`,
+                `/news-c2.webp`
             ]
         },
         {
             id: 4,
             title: "Event Highlights",
             images: [
-                `/News-D1.jpg`,
-                `/News-D2.jpg`
+                `/news-d1.webp`,
+                `/news-d2.webp`
             ]
         },
         {
             id: 5,
             title: "Press Release",
             images: [
-                `/News-D1.jpg`
+                `/news-d1.webp`
             ]
         },
         {
             id: 6,
             title: "Announcements",
             images: [
-                `/News-E.jpg`
+                `/news-e.webp`
             ]
         },
         {
             id: 7,
             title: "Gallery",
             images: [
-                `/News-F.jpg`,
+                `/news-f.webp`,
             ]
         },
         {
             id: 8,
             title: "Media Coverage",
             images: [
-                `/News-G1.jpg`,
-                `/News-G2.jpg`,
-                `/News-G3.jpg`,
-                `/News-G4.jpg`
+                `/news-g1.webp`,
+                `/news-g2.webp`,
+                `/news-g3.webp`,
+                `/news-g4.webp`
             ]
         },
         {
             id: 9,
             title: "Spotlight",
             images: [
-                `/News-H.jpg`
+                `/news-h.webp`
             ]
         },
         {
             id: 10,
             title: "Archive",
             images: [
-                `/News-i.jpg`
+                `/news-i.webp`
             ]
         },
         {
             id: 11,
             title: "Photo Stories",
             images: [
-                `/News-J1.jpg`,
-                `/News-J2.jpg`,
-                `/News-J3.jpg`,
-                `/News-J4.jpg`
+                `/news-j1.webp`,
+                `/news-j2.webp`,
+                `/news-j3.webp`,
+                `/news-j4.webp`
             ]
         }
     ];
@@ -105,7 +105,7 @@ export default function News() {
                 {/* Banner Section */}
                 <div className="banner-section">
                     <img
-                        src="/Illuminations.Banner.JPG"
+                        src="/illuminations.banner.webp"
                         alt="News Banner"
                         className="banner-image"
                     />

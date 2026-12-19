@@ -21,16 +21,10 @@ export default function Sculptures() {
             <div className="Sculptures">
                 <div className='About_container_image'>
                     <img
-                        src="New-54.png"
+                        src="/new-sculpture-banner.webp"
                         alt="Modern Architecture Interior Design"
                         loading="lazy"
                     />
-                    <div className="image_overlay">
-                        <div className="overlay_content">
-                            <h1>Sculptures</h1>
-                            <p>the silent storytellers of your space </p>
-                        </div>
-                    </div>
                 </div>
 
                 <div className="Project_Section">
@@ -49,7 +43,7 @@ export default function Sculptures() {
                             <div className="col-lg-4 col-md-12 order-lg-1 order-2">
                                 <div id='Sculptures-container-Project-card' className="Sculptures-project-card">
                                     <div id='Sculptures-image' className="image-container">
-                                        <img src="/Sculptures-5.jpg" alt="Kota Project" loading="lazy" />
+                                        <img src="/sculptures-5.webp" alt="Kota Project" loading="lazy" />
                                         <div className="overlay">
                                             <div className="overlay-content">
                                                 <h3>Sports Pedestal Sculpture</h3>
@@ -71,7 +65,7 @@ export default function Sculptures() {
                                     <div className="col-12">
                                         <div className="Sculptures-project-card">
                                             <div className="image-container">
-                                                <img src="/Sculptures-2.JPG" alt='Jaipur Project' loading="lazy" />
+                                                <img src="/sculptures-2.webp" alt='Jaipur Project' loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>Mahatma Gandhi Life-Size Statue, Constitution Park, Jaipur </h3>
@@ -88,7 +82,7 @@ export default function Sculptures() {
                                     <div className="col-12">
                                         <div className="Sculptures-project-card">
                                             <div className="image-container">
-                                                <img src="/New-45.jpeg" alt="RAAS Chhatrasagar" loading="lazy" />
+                                                <img src="/new-45.webp" alt="RAAS Chhatrasagar" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>Arjuna Statue, SMS Stadium, Jaipur </h3>
@@ -113,7 +107,7 @@ export default function Sculptures() {
                                     <div className="col-12">
                                         <div className="Sculptures-project-card">
                                             <div className="image-container">
-                                                <img src="/New-53.jpeg" alt="WTP Project" loading="lazy" />
+                                                <img src="/new-53.webp" alt="WTP Project" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>Freedom Fighters Sculpture, Laxmi Mandir, Jaipur </h3>
@@ -130,7 +124,7 @@ export default function Sculptures() {
                                     <div className="col-lg-12 col-md-12 col-sm-12">
                                         <div className="Sculptures-project-card">
                                             <div className="image-container">
-                                                <img src="/Shaurya-image.jpg" alt="Omex Chok" loading="lazy" />
+                                                <img src="/shaurya-image.webp" alt="Omex Chok" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3> Shaurya Stambh, Kota </h3>
@@ -150,7 +144,7 @@ export default function Sculptures() {
                             <div className="col-lg-5 col-md-12">
                                 <div id='Sculptures-container-Project-card' className="Sculptures-project-card">
                                     <div className="image-container">
-                                        <img src="/Sculptures-4.jpg" alt="Commercial Project" loading="lazy" />
+                                        <img src="/sculptures-4.webp" alt="Commercial Project" loading="lazy" />
                                         <div className="overlay">
                                             <div className="overlay-content">
                                                 <h3> Constitution Pillar, Rajasthan University </h3>
@@ -175,7 +169,7 @@ export default function Sculptures() {
                                     <div className="col-12">
                                         <div className="Sculptures-project-card">
                                             <div className="image-container">
-                                                <img src="/New-50.jpeg" alt="Riverfront Development" loading="lazy" />
+                                                <img src="/new-50.webp" alt="Riverfront Development" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>Chambal Mata – Largest Marble Statue, Chambal River Front, Kota </h3>
@@ -192,7 +186,7 @@ export default function Sculptures() {
                                     <div className="col-lg-12 col-md-12 col-sm-12">
                                         <div className="Sculptures-project-card">
                                             <div className="image-container">
-                                                <img src="/New-47.jpeg" alt="Gold Palace, Jaipur" loading="lazy" />
+                                                <img src="/new-47.webp" alt="Gold Palace, Jaipur" loading="lazy" />
                                                 <div className="overlay">
                                                     <div className="overlay-content">
                                                         <h3>Lions at Chambal River Front </h3>
@@ -213,7 +207,7 @@ export default function Sculptures() {
                             <div className="col-lg-4 col-md-12">
                                 <div id='Sculptures-container-Project-card' className="Sculptures-project-card">
                                     <div className="image-container">
-                                        <img src="/New-49.jpeg" alt="Greenfield Township" loading="lazy" />
+                                        <img src="/new-49.webp" alt="Greenfield Township" loading="lazy" />
                                         <div className="overlay">
                                             <div className="overlay-content">
                                                 <h3> Kirti Stambh, Kota</h3>
@@ -235,7 +229,7 @@ export default function Sculptures() {
                     <div className="Crocodile">
                         <div className="Sculptures-project-card">
                             <div className="image-container">
-                                <img src="/New-46.jpeg" alt="Greenfield Township" loading="lazy" />
+                                <img src="/new-46.webp" alt="Greenfield Township" loading="lazy" />
                                 <div className="overlay">
                                     <div className="overlay-content">
                                         <h3> Crocu- The mascot of Chambal River Front</h3>

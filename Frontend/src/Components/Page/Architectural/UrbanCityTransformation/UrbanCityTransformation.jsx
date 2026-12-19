@@ -4,8 +4,8 @@ import "./UrbanCityTransformation.css";
 const slides = [
     {
         id: 1,
-        oldImage: "/Kota-image-11.png",
-        newImage: "/Kota-image-10.png",
+        oldImage: "/kota-image-11.webp",
+        newImage: "/kota-image-10.webp",
         oldLabel: "Earlier",
         newLabel: "Now",
         oldPoints: ["No Effective Flood Control Mechanism"],
@@ -13,8 +13,8 @@ const slides = [
     },
     {
         id: 2,
-        oldImage: "/Kota-image-13.png",
-        newImage: "/Kota-image-12.png",
+        oldImage: "/kota-image-13.webp",
+        newImage: "/kota-image-12.webp",
         oldLabel: "Earlier",
         newLabel: "Now",
         oldPoints: ["Unutilised ghats"],
@@ -22,8 +22,8 @@ const slides = [
     },
     {
         id: 3,
-        oldImage: "/Kota-image-14.jpeg",
-        newImage: "/Kota-image-15.jpeg",
+        oldImage: "/kota-image-14.webp",
+        newImage: "/kota-image-15.webp",
         oldLabel: "Earlier",
         newLabel: "Now",
         oldPoints: ["Improper Traffic Management"],
@@ -31,8 +31,8 @@ const slides = [
     },
     {
         id: 4,
-        oldImage: "/Kota-image-16.jpeg",
-        newImage: "/Kota-image-17.jpeg",
+        oldImage: "/kota-image-16.webp",
+        newImage: "/kota-image-17.webp",
         oldLabel: "Earlier",
         newLabel: "Now",
         oldPoints: ["Limited Public Spaces & Obsolete infrastructure"],
@@ -43,14 +43,14 @@ const slides = [
 const chambalSlides = [
     {
         images: [
-            { src: "/Kota-image-10.png", label: "Aerial View" },
-            { src: "/Kota-image-11.png", label: "Heritage Ghats" },
+            { src: "/kota-image-10.webp", label: "Aerial View" },
+            { src: "/kota-image-11.webp", label: "Heritage Ghats" },
         ],
     },
     {
         images: [
-            { src: "/Kota-image-12.png", label: "Iconic Sculptures" },
-            { src: "/Kota-image-13.png", label: "Riverfront Promenade" },
+            { src: "/kota-image-12.webp", label: "Iconic Sculptures" },
+            { src: "/kota-image-13.webp", label: "Riverfront Promenade" },
         ],
     },
 ];
@@ -58,14 +58,14 @@ const chambalSlides = [
 const parkSlides = [
     {
         images: [
-            { src: "/Kota-image-13.png", label: "Lush Gardens" },
-            { src: "/Kota-image-14.jpeg", label: "Oxygen Park" },
+            { src: "/kota-image-13.webp", label: "Lush Gardens" },
+            { src: "/kota-image-14.webp", label: "Oxygen Park" },
         ],
     },
     {
         images: [
-            { src: "/Kota-image-15.jpeg", label: "Walking Trails" },
-            { src: "/Kota-image-16.jpeg", label: "Recreational Zones" },
+            { src: "/kota-image-15.webp", label: "Walking Trails" },
+            { src: "/kota-image-16.webp", label: "Recreational Zones" },
         ],
     },
 ];
@@ -79,10 +79,10 @@ const allTimelineItems = [
 ];
 
 const trafficItems = [
-    { img: "/Kota-image-18.jpeg", label: "Reduced Travel Time" },
-    { img: "/Kota-image-19.jpeg", label: "Smart Urban Planning" },
-    { img: "/Kota-image-20.jpeg", label: "Flyovers & Underpasses" },
-    { img: "/Kota-image-21.jpeg", label: "Redesigned Roundabouts" },
+    { img: "/kota-image-18.webp", label: "Reduced Travel Time" },
+    { img: "/kota-image-19.webp", label: "Smart Urban Planning" },
+    { img: "/kota-image-20.webp", label: "Flyovers & Underpasses" },
+    { img: "/kota-image-21.webp", label: "Redesigned Roundabouts" },
 ];
 
 function useSlider(length, autoDelay = 4000) {
@@ -232,10 +232,7 @@ export default function     UrbanCityTransformation() {
         <>
             {/* ── Banner ── */}
             <div className="UrbanCity-Banner">
-                <img src="/Kota-image-9.jpeg" alt="UrbanCity City" />
-                <div className="UrbanCity-image">
-                    <img src="/Kota-image-1.png" alt="UrbanCity Logo" />
-                </div>
+                <img src="/new-urban-architectecture-banner.webp" alt="UrbanCity City" />
             </div>
 
             {/* ── Then & Now ── */}

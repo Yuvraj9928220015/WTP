@@ -13,13 +13,13 @@ export default function Hotels() {
         },
         {
             id: 2,
-            image: '/Hotel-IMG_7712.jpg',
+            image: '/hotel-img_7712.webp',
             title: 'Shakun Hotel',
             description: 'Experience modern comfort with warm hospitality in a peaceful and elegant setting.',
         },
         {
             id: 3,
-            image: '/Hotel-shakun.PNG',
+            image: '/hotel-shakun.webp',
             title: 'Shakun Fort',
             description: 'A majestic heritage retreat blending royal charm with modern comfort and luxury.',
         }
@@ -31,22 +31,10 @@ export default function Hotels() {
                 {/* Banner Section */}
                 <div className='About_container_image'>
                     <img
-                        src="/Hotel-Banner.jpg"
+                        src="/new-hospitality-infrastructure-banner.webp"
                         alt="Modern Architecture Interior Design"
                         loading="lazy"
                     />
-                    <div className="image_overlay">
-                        <div className="overlay_content">
-                            <h1>Hospitality Infrastructure </h1>
-                            <div className="Sustainability-prag-section">
-                                <p className='Sustainability-prag'>
-                                    We design hotels and leisure environments using eco-friendly materials,
-                                    energy-efficient systems, and innovative solutions that elevate guest
-                                    comfort while reducing environmental impact.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
                 </div>
 
                 {/* Rooms Section */}
@@ -87,7 +75,7 @@ export default function Hotels() {
                                 <div className="small-images-stack">
                                     <div className="small-image-container">
                                         <img
-                                            src="/ShivVilas-01.png"
+                                            src="/shivvilas-01.webp"
                                             alt="Hotel Interior"
                                         />
                                     </div>
@@ -95,7 +83,7 @@ export default function Hotels() {
 
                                 <div className="large-image-container">
                                     <img
-                                        src="/ShivVila-02.png"
+                                        src="/shivvila-02.webp"
                                         alt="Hotel Pool View"
                                     />
                                 </div>
@@ -143,17 +131,17 @@ export default function Hotels() {
                     </div>
                     <div className="services-grid">
                         <div className="service-card">
-                            <img src="/Hotel_thumb.jpg" alt="Room Service" />
+                            <img src="/hotel_thumb.webp" alt="Room Service" />
                             <h3>Rajasthali Resort</h3>
                             <p>A luxury escape where royal comfort meets serene natural beauty.</p>
                         </div>
                         <div className="service-card">
-                            <img src="/Hotel_IMG_7.jpg" alt="Spa & Wellness" />
+                            <img src="/hotel_img_7.webp" alt="Spa & Wellness" />
                             <h3>Shakun Hotel</h3>
                             <p>Experience modern comfort with warm hospitality in a peaceful and elegant setting.</p>
                         </div>
                         <div className="service-card">
-                            <img src="/Hotel-shakun.PNG" alt="Concierge" />
+                            <img src="/hotel-shakun.webp" alt="Concierge" />
                             <h3>Shakun Fort</h3>
                             <p>A majestic heritage retreat blending royal charm with modern comfort and luxury.</p>
                         </div>

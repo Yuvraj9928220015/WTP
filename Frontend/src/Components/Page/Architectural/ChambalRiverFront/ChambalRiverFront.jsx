@@ -30,30 +30,30 @@ function generateWavePath(totalWidth, h, amplitude, freq) {
 const wavePath = generateWavePath(TRACK_WIDTH * 2, SVG_H, AMPLITUDE, ITEM_SPACING);
 
 const timelineData = [
-    { title: "Barrage Garden Entry Plaza", img: "/East-Bank-1.jpg", position: "bottom" },
-    { title: "Jawahar Ghat", img: "/West-Bank-1.jpg", position: "top" },
-    { title: "Mukut Mahal ", img: "/East-Bank-2.png", position: "bottom" },
-    { title: "Geeta Ghat", img: "/West-Bank-2.JPG", position: "top" },
-    { title: "Chambal Mata Ghat", img: "/East-Bank-3.JPG", position: "bottom" },
-    { title: "Shanti Ghat", img: "/West-Bank-3.JPG", position: "top" },
-    { title: "ganesh Pole", img: "/East-Bank-4.JPG", position: "bottom" },
-    { title: "Nandi ghat", img: "/West-Bank-4.JPG", position: "top" },
-    { title: "Maru Ghat", img: "/East-Bank-5.JPG", position: "bottom" },
-    { title: "Roshan Ghat", img: "/West-Bank-5.JPG", position: "top" },
-    { title: "Jantar Mantar Ghat", img: "/East-Bank-6.JPG", position: "bottom" },
-    { title: "Tiranga Ghat", img: "/West-Bank-6.JPG", position: "top" },
-    { title: "Vishwamatri Ghat", img: "/East-Bank-7.JPG", position: "bottom" },
-    { title: "Shaurya Ghat", img: "/West-Bank-7.JPG", position: "top" },
-    { title: "Hadoti Ghat", img: "/East-Bank-8.JPG", position: "bottom" },
-    { title: "Rajputana Ghat", img: "/West-Bank-8.JPG", position: "top" },
-    { title: "Innovation", img: "/East-Bank-9.JPG", position: "bottom" },
-    { title: "Jugnu ghat", img: "/West-Bank-9.jpg", position: "top" },
-    { title: "Landmark", img: "/East-Bank-10.JPG", position: "bottom" },
-    { title: "Hathi ghat", img: "/West-Bank-10.JPG", position: "top" },
-    { title: "Legacy", img: "/East-Bank-11.JPG", position: "bottom" },
-    { title: "Balaji Ghat", img: "/West-Bank-11.png", position: "top" },
-    { title: "Resilience", img: "/East-Bank-12.jpg", position: "bottom" },
-    { title: "Pride", img: "/West-Bank-12.JPG", position: "top" },
+    { title: "Barrage Garden Entry Plaza", img: "/east-bank-1.webp", position: "bottom" },
+    { title: "Jawahar Ghat", img: "/west-bank-1.webp", position: "top" },
+    { title: "Mukut Mahal ", img: "/east-bank-2.webp", position: "bottom" },
+    { title: "Geeta Ghat", img: "/west-bank-2.webp", position: "top" },
+    { title: "Chambal Mata Ghat", img: "/east-bank-3.webp", position: "bottom" },
+    { title: "Shanti Ghat", img: "/west-bank-3.webp", position: "top" },
+    { title: "ganesh Pole", img: "/east-bank-4.webp", position: "bottom" },
+    { title: "Nandi ghat", img: "/west-bank-4.webp", position: "top" },
+    { title: "Maru Ghat", img: "/east-bank-5.webp", position: "bottom" },
+    { title: "Roshan Ghat", img: "/west-bank-5.webp", position: "top" },
+    { title: "Jantar Mantar Ghat", img: "/east-bank-6.webp", position: "bottom" },
+    { title: "Tiranga Ghat", img: "/west-bank-6.webp", position: "top" },
+    { title: "Vishwamatri Ghat", img: "/east-bank-7.webp", position: "bottom" },
+    { title: "Shaurya Ghat", img: "/west-bank-7.webp", position: "top" },
+    { title: "Hadoti Ghat", img: "/east-bank-8.webp", position: "bottom" },
+    { title: "Rajputana Ghat", img: "/west-bank-8.webp", position: "top" },
+    { title: "Innovation", img: "/east-bank-9.webp", position: "bottom" },
+    { title: "Jugnu ghat", img: "/west-bank-9.webp", position: "top" },
+    { title: "Landmark", img: "/east-bank-10.webp", position: "bottom" },
+    { title: "Hathi ghat", img: "/west-bank-10.webp", position: "top" },
+    { title: "Legacy", img: "/east-bank-11.webp", position: "bottom" },
+    { title: "Balaji Ghat", img: "/west-bank-11.webp", position: "top" },
+    { title: "Resilience", img: "/east-bank-12.webp", position: "bottom" },
+    { title: "Pride", img: "/west-bank-12.webp", position: "top" },
 ];
 
 const ChambalRiverFront = () => {
@@ -104,7 +104,7 @@ const ChambalRiverFront = () => {
                 {/* ── Hero ── */}
                 <div className="hero-section">
                     <div className="hero-image-container">
-                        <img src="/ChambalRiverFront-Banner.JPG" alt="Chambal River Front" className="hero-image" />
+                        <img src="/chambalriverfront-banner.webp" alt="Chambal River Front" className="hero-image" />
                         <div className="hero-overlay">
                             <div className="hero-content">
                                 <h1 className="hero-title">Chambal River Front</h1>
@@ -128,9 +128,9 @@ const ChambalRiverFront = () => {
                         <div className="container-fluid">
                             <div className="row">
                                 {[
-                                    { src: "/ChambalRiverFront-New-1.jpeg", title: "Largest Marble Statue Of World" },
-                                    { src: "/ChambalRiverFront-New-2.jpeg", title: "World's Largest Nandi Statue" },
-                                    { src: "/ChambalRiverFront-New-3.jpeg", title: "Biggest Face Mask Architecture of the World" },
+                                    { src: "/chambalriverfront-new-1.webp", title: "Largest Marble Statue Of World" },
+                                    { src: "/chambalriverfront-new-2.webp", title: "World's Largest Nandi Statue" },
+                                    { src: "/chambalriverfront-new-3.webp", title: "Biggest Face Mask Architecture of the World" },
                                 ].map((box, i) => (
                                     <div className="col-4" key={i}>
                                         <div className="tours-section-Box">

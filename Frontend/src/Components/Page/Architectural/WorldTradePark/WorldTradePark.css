@@ -1,8 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700&family=Lato:ital,wght@0,300;0,400;0,700;1,300&display=swap');
 
-/* ══════════════════════════════
-   RESET
-══════════════════════════════ */
 *,
 *::before,
 *::after {
@@ -11,9 +8,6 @@
     box-sizing: border-box;
 }
 
-/* ══════════════════════════════
-   ANIMATIONS
-══════════════════════════════ */
 @keyframes fadeUp {
     from {
         opacity: 0;
@@ -58,7 +52,6 @@
     }
 }
 
-/* ===== HERO WRAPPER ===== */
 .wtp-wrapper {
     position: relative;
     width: 100%;
@@ -69,7 +62,6 @@
     padding-top: 100px;
 }
 
-/* ===== BACKGROUND IMAGE ===== */
 .wtp-bg {
     position: absolute;
     inset: 0;
@@ -80,7 +72,6 @@
     z-index: 0;
 }
 
-/* ===== TEXT CONTENT ===== */
 .wtp-content {
     position: relative;
     z-index: 2;
@@ -102,7 +93,6 @@
     }
 }
 
-/* ===== "— The Marvel of —" ===== */
 .wtp-top-text {
     font-family: 'Cinzel', serif;
     font-style: italic;
@@ -114,7 +104,14 @@
     text-shadow: 0 2px 8px #00000099;
 }
 
-/* ===== MAIN TITLE ===== */
+.street-card-title {
+    font-family: 'Cinzel', serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #080808;
+    margin: 0 0 8px 0;
+}
+
 .wtp-title {
     font-family: 'Cinzel Decorative', serif;
     font-weight: 700;
@@ -140,7 +137,6 @@
     height: 100%;
 }
 
-/* ===== SUBTITLE "Jaipur" ===== */
 .wtp-subtitle {
     font-family: 'Cinzel', serif;
     font-weight: 400;
@@ -152,7 +148,6 @@
     text-shadow: 0 2px 10px #00000099;
 }
 
-/* ===== DECORATIVE DIVIDER ===== */
 .wtp-divider {
     display: flex;
     align-items: center;
@@ -173,7 +168,6 @@
     color: #f0d080;
 }
 
-/* ===== HERO TAGLINE ===== */
 .wtp-tagline {
     font-family: 'Lato', sans-serif;
     font-size: clamp(0.75rem, 1.8vw, 1.3rem);
@@ -188,10 +182,6 @@
     gap: 10px;
 }
 
-/* ══════════════════════════════════════════════════
-   ░░  GLOBAL THEMED INTERIORS  ░░
-══════════════════════════════════════════════════ */
-
 .global-section {
     background: linear-gradient(180deg, #f0e0b0 0%, #f9f0d8 40%, #f0e0b0 100%);
     padding: 60px clamp(16px, 5vw, 56px) 68px;
@@ -201,7 +191,6 @@
     border-bottom: 2px solid #c9a22788;
 }
 
-/* ── Floating side thumbnails ── */
 .global-thumb {
     position: absolute;
     top: 38px;
@@ -224,7 +213,6 @@
 }
 
 .global-thumb-tip {
-    /* font-family: 'Lato', sans-serif; */
     font-weight: 500;
     font-size: clamp(0.58rem, 0.9vw, 0.92rem);
     color: #2a1a00;
@@ -262,7 +250,6 @@
     opacity: 0.8;
 }
 
-/* ── Section header ── */
 .global-header {
     text-align: center;
     position: relative;
@@ -352,7 +339,6 @@
 /* ── Single street card ── */
 .street-card {
     overflow: hidden;
-    box-shadow: 0 8px 28px #00000055;
     transition: transform 0.35s ease, box-shadow 0.35s ease;
     cursor: pointer;
 }
@@ -410,7 +396,7 @@
     font-family: 'Cinzel', serif;
     font-weight: 700;
     font-size: clamp(0.78rem, 1.5vw, 1.6rem);
-    color: #3a3a3a;
+    color: #020202;
     letter-spacing: 0.1em;
     white-space: nowrap;
     margin: 0;
@@ -420,7 +406,7 @@
     font-family: 'Lato', sans-serif;
     font-weight: 600;
     font-size: clamp(0.62rem, 1.1vw, 16px);
-    color: #3a2800e1;
+    color: #b17900e1;
     letter-spacing: 1px;
     line-height: 1.55;
     margin: 0;

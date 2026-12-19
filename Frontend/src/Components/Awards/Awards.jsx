@@ -6,8 +6,8 @@ const awardsData = [
         id: 1,
         category: "AWARDS & FELICITATIONS ",
         images: [
-            'Awards-1.jpg',
-            'Awards-2.jpg',
+            'Awards-New-image-1.png',
+            'Awards-New-image-2.png',
         ],
         achievements: [
             { year: '2025', text: 'Pride of Rajasthan’ Award by Hon ble Chief Minister of Rajasthan' },
@@ -21,7 +21,7 @@ const awardsData = [
         id: 2,
         category: "Rajasthan",
         images: [
-            'Awards-6.jpg',
+            'Awards-New-image-3.png',
             // 'Awards-7.jpg',
             // 'Awards-8.jpg'
         ],
@@ -36,8 +36,8 @@ const awardsData = [
         id: 3,
         category: "(India), Odisha Chapter",
         images: [
-            'Awards-9.jpg',
-            'Awards-10.jpg'
+            'Awards-New-image-4.png',
+            'Awards-New-image-5.png'
         ],
         achievements: [
             { year: '2016', text: 'Awarded by “MyFM - Dainik Bhaskar Group” for Best Architect of the year. ' },
@@ -49,12 +49,12 @@ const awardsData = [
         id: 4,
         category: "Commercial Architecture",
         images: [
-            'Awards-11.jpg',
-            'Awards-12.jpg',
-            'Awards-13.jpg',
-            'Awards-14.jpg',
-            'Awards-15.jpg',
-            'Awards-16.jpg'
+            'Awards-New-image-6.png',
+            'Awards-New-image-7.png',
+            'Awards-New-image-8.png',
+            'Awards-New-image-9.png',
+            'Awards-New-image-10.png',
+            'Awards-New-image-11.png'
         ],
         achievements: [
             { year: '2015', text: 'Best Commercial High Rise Architecture Award by “Indian Property Awards 2015' },
@@ -70,10 +70,8 @@ const awardsData = [
         id: 5,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-17.jpg',
-            'Awards-18.jpg',
-            // 'Awards-19.jpg',
-            // 'Awards-20.jpg'
+            'Awards-New-image-12.png',
+            'Awards-New-image-13.png',
         ],
         achievements: [
             { year: '2010', text: 'Best Entrepreneur Engineer award by “United Engineers Council, Rajasthan' },
@@ -89,9 +87,9 @@ const awardsData = [
         category: "Architectural Engineering. ",
         images: [
             // '/JCI-2006.jpg',
-            'Awards-21.jpg',
-            'Awards-22.jpg',
-            'Awards-23.jpg'
+            'Awards-New-image-14.png',
+            'Awards-New-image-15.png',
+            'Awards-New-image-16.png'
         ],
         achievements: [
             { year: '2006', text: 'Most Outstanding Young Person Award by “JCI Jaipur' },
@@ -106,10 +104,10 @@ const awardsData = [
         id: 7,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-24.jpg',
-            'Awards-25.jpg',
-            'Awards-26.jpg',
-            'Awards-27.jpg'
+            'Awards-New-image-17.png',
+            'Awards-New-image-18.png',
+            'Awards-New-image-19.png',
+            'Awards-New-image-20.png'
         ],
         achievements: [
             { year: '2004', text: ' Honored for eminence in the field of Architecture and Building Design by His Excellency, The Governor of Rajasthan, Sh. Madan Lal Khurana on 18th Feb, 2004 by Keshav Navneet.' },
@@ -124,10 +122,10 @@ const awardsData = [
         id: 8,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-28.jpg',
-            'Awards-29.jpg',
-            'Awards-30.jpg',
-            'Awards-31.jpg'
+            'Awards-New-image-21.png',
+            'Awards-New-image-22.png',
+            'Awards-New-image-23.png',
+            'Awards-New-image-24.png'
         ],
         achievements: [
             { year: '2002', text: ' Felicitated by Hon’ble Vice President of India, Sh. Bhairon Singh Shekhawat for the design of Tagore Hospital and Research Institute, Jaipur. ' },
@@ -142,9 +140,9 @@ const awardsData = [
         id: 9,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-32.jpg',
-            'Awards-33.jpg',
-            'Awards-34.jpg'
+            'Awards-New-image-25.png',
+            'Awards-New-image-26.png',
+            'Awards-New-image-27.png'
         ],
         achievements: [
             { year: '1999', text: 'Selected in the Working Group constituted for the 11th Five-Year Plan for U.D.H. & L.S.G. Departments, and is the only non-governmental member.  ' },
@@ -167,7 +165,7 @@ export default function Awards() {
             {/* Hero Section */}
             <div className='hero-section'>
                 <img
-                    src="/Awards-Banner.jpg"
+                    src="/awards-banner.webp"
                     alt="Modern Architecture Interior Design"
                     className="hero-image"
                     loading="lazy"
@@ -179,7 +177,7 @@ export default function Awards() {
                         <div className="hero-stats">
                             <div className="stat-item">
                                 <span className="awards-stat-number">25+</span>
-                                <span className="stat-label">Awards Won</span>
+                                <span className="awards-stat-label">Awards Won</span>
                             </div>
                             <div className="stat-item">
                                 <span className="awards-stat-number">15+</span>

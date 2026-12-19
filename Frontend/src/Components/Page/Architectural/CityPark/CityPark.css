@@ -1,3 +1,335 @@
-.City-Park-Banner img {
+:root {
+    --gap: 7px;
+    --gold: #cdaa6c;
+    --dark: #111;
+    --row-sm: 620px;
+    --row-md: 580px;
+    --row-full: 800px;
+    --row-tall: calc(var(--row-sm) * 2 + var(--gap));
+    --row-portrait: 500px;
+    --row-med2: 540px;
+    --row-vtall: calc(var(--row-med2) * 2 + var(--gap));
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.city-park-layout {
+    margin: 0 auto;
+    background: #fafafa;
+    font-family: 'Georgia', serif;
+}
+
+/* ── Spacing between sections ── */
+.section-block {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+}
+
+.section-block-container {
+    padding: 20px;
+}
+
+/* ── Top Banner ── */
+.city-park-banner img {
     width: 100%;
+    height: 100vh;
+    color: #fff;
+}
+
+.banner-content h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.banner-content p {
+    font-size: 0.95rem;
+    color: #ccc;
+    font-style: italic;
+}
+
+/* ── Shared Image Card ── */
+.image-card {
+    position: relative;
+    overflow: hidden;
+    background-color: #e0e0e0;
+    flex-shrink: 0;
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.image-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ── Hover Overlay ── */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            #000000d1 0%,
+            #00000059 55%,
+            transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 18px 16px 16px;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.image-card:hover .overlay {
+    opacity: 1;
+}
+
+.overlay-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    line-height: 1.3;
+}
+
+.overlay-desc {
+    font-size: 0.76rem;
+    color: #ddd;
+    line-height: 1.5;
+}
+
+/* ── Full-Width Card ── */
+.full-width-card {
+    width: 100%;
+    height: var(--row-full);
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.full-width-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.full-width-card:hover img {
+    transform: scale(1.04);
+}
+
+/* The full-width card also needs the overlay */
+.full-width-card .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            #000000c7 0%,
+            #00000040 50%,
+            transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 22px 20px 18px;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+
+.full-width-card:hover .overlay {
+    opacity: 1;
+}
+
+/* ══════════════════════════════════════════
+   GRID LAYOUTS — Fixed row heights
+   ══════════════════════════════════════════ */
+
+/* ── Type 1: Left Tall | Right Two Stacked  (Section 1) ── */
+.grid-layout.type-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: var(--row-sm) var(--row-sm);
+    gap: var(--gap);
+}
+
+/* First child spans both rows */
+.grid-layout.type-1 .tall-card {
+    grid-row: 1 / 3;
+    height: var(--row-tall);
+}
+
+/* The two right cards each fill one row */
+.grid-layout.type-1 .image-card:not(.tall-card) {
+    height: var(--row-sm);
+}
+
+/* ── Type 2: Left Narrow Vertical | Right Two Stacked  (Section 2) ── */
+.grid-layout.type-2 {
+    display: grid;
+    grid-template-columns: 1.1fr 1.9fr;
+    grid-template-rows: var(--row-med2) var(--row-med2);
+    gap: var(--gap);
+}
+
+.grid-layout.type-2 .long-vertical {
+    grid-row: 1 / 3;
+    height: var(--row-vtall);
+}
+
+.grid-layout.type-2 .image-card:not(.long-vertical) {
+    height: var(--row-med2);
+}
+
+/* ── Type 3: Two Equal Columns  (Sections 3 & 4) ── */
+.grid-layout.type-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: var(--row-md);
+    gap: var(--gap);
+}
+
+.grid-layout.type-3 .image-card {
+    height: var(--row-md);
+}
+
+/* ── Type 4: Three Equal Portrait Columns  (Section 5) ── */
+.grid-layout.type-4 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: var(--row-portrait);
+    gap: var(--gap);
+}
+
+.grid-layout.type-4 .image-card {
+    height: var(--row-portrait);
+}
+
+/* ── Type 5: Left Tall | Right Two Stacked  (Section 6) ── */
+.grid-layout.type-5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: var(--row-sm) var(--row-sm);
+    gap: var(--gap);
+}
+
+.grid-layout.type-5 .helipad-card {
+    grid-row: 1 / 3;
+    height: var(--row-tall);
+}
+
+.right-sub-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    height: var(--row-tall);
+}
+
+.right-sub-grid .image-card {
+    flex: 1;
+    min-height: 0;
+    /* critical: lets flex children shrink correctly */
+}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE
+   ══════════════════════════════════════════ */
+
+/* ── Tablet  (≤ 900px) ── */
+@media (max-width: 900px) {
+    :root {
+        --row-sm: 200px;
+        --row-med2: 200px;
+        --row-md: 240px;
+        --row-full: 280px;
+        --row-portrait: 300px;
+        --row-tall: calc(var(--row-sm) * 2 + var(--gap));
+        --row-vtall: calc(var(--row-med2) * 2 + var(--gap));
+    }
+
+    .city-park-layout {
+        padding: 16px;
+    }
+
+    .banner-content h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* ── Mobile  (≤ 600px) ── */
+@media (max-width: 600px) {
+    :root {
+        --row-sm: 220px;
+        --row-med2: 220px;
+        --row-md: 220px;
+        --row-full: 240px;
+        --row-portrait: 260px;
+        --row-tall: calc(var(--row-sm) * 2 + var(--gap));
+        --row-vtall: calc(var(--row-med2) * 2 + var(--gap));
+    }
+
+    .city-park-layout {
+        padding: 10px;
+    }
+
+    .banner-content h1 {
+        font-size: 1.2rem;
+        letter-spacing: 1.5px;
+    }
+
+    /* All multi-column grids collapse to single column */
+    .grid-layout.type-1,
+    .grid-layout.type-2,
+    .grid-layout.type-3,
+    .grid-layout.type-4,
+    .grid-layout.type-5 {
+        grid-template-columns: 1fr;
+        grid-template-rows: unset;
+    }
+
+    /* Spanning cards go back to normal flow */
+    .grid-layout.type-1 .tall-card,
+    .grid-layout.type-2 .long-vertical,
+    .grid-layout.type-5 .helipad-card {
+        grid-row: auto;
+        height: var(--row-md);
+    }
+
+    /* All cards same landscape height on mobile */
+    .grid-layout.type-1 .image-card,
+    .grid-layout.type-2 .image-card,
+    .grid-layout.type-3 .image-card,
+    .grid-layout.type-4 .image-card,
+    .grid-layout.type-5 .image-card {
+        height: var(--row-md);
+    }
+
+    /* Section 6 right sub-grid stacks naturally */
+    .right-sub-grid {
+        height: auto;
+    }
+
+    /* Always show overlay text on mobile (no hover) */
+    .overlay,
+    .full-width-card .overlay {
+        opacity: 1;
+        background: linear-gradient(to top,
+                #000000bf 0%,
+                transparent 60%);
+    }
 }

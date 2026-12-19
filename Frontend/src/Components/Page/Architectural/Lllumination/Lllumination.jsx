@@ -157,16 +157,10 @@ const Illumination = () => {
             <div className='illumination-container'>
                 <div className="monuments-header">
                     <img
-                        src="Illuminations.Banner.JPG"
+                        src="/new-illuminations-banner.webp"
                         alt="Modern Architecture Interior Design"
                         className="header-image"
                     />
-                    <div className="header-overlay">
-                        <div className="header-content">
-                            <h1>Illuminations</h1>
-                            <p>breathtaking views created with the cascading of lights</p>
-                        </div>
-                    </div>
                 </div>
                 <div className="illumination-container-fluid">
                     <div className='illumination-container-main'>

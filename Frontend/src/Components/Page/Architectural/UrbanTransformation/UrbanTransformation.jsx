@@ -1,10 +1,10 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import './UrbanTransformation.css';
 
-// ─── CONFIG ───────────────────────────────────────────────
+// ─── CONFIG ───
 const AUTOPLAY_DELAY = 2000;
 const TRANSITION_MS = 500;
-const GAP = 20; // px gap between cards
+const GAP = 20;
 
 function GallerySlider({ images, sectionId }) {
     const [visibleCount, setVisibleCount] = useState(3);
@@ -30,13 +30,11 @@ function GallerySlider({ images, sectionId }) {
         ...images.slice(0, vis),
     ];
 
-    // ── Compute raw px offset from logical index ────────────
     const getOffset = useCallback((logicalIdx, cw, clones) => {
         const rawPos = logicalIdx + clones;
         return -((rawPos) * (cw + GAP));
     }, []);
 
-    // ── Jump silently (no animation) ────────────────────────
     const jumpTo = useCallback((logicalIdx, cw, clones) => {
         indexRef.current = logicalIdx;
         setDotIndex(((logicalIdx % origLen) + origLen) % origLen);
@@ -44,7 +42,6 @@ function GallerySlider({ images, sectionId }) {
         setOffset(getOffset(logicalIdx, cw, clones));
     }, [origLen, getOffset]);
 
-    // ── Slide with animation ─────────────────────────────────
     const slideTo = useCallback((logicalIdx, cw, clones) => {
         indexRef.current = logicalIdx;
         setDotIndex(((logicalIdx % origLen) + origLen) % origLen);
@@ -52,7 +49,6 @@ function GallerySlider({ images, sectionId }) {
         setOffset(getOffset(logicalIdx, cw, clones));
     }, [origLen, getOffset]);
 
-    // ── Measure viewport → derive cardWidth ─────────────────
     const measure = useCallback(() => {
         if (!viewportRef.current) return;
         const vw = window.innerWidth;
@@ -70,7 +66,6 @@ function GallerySlider({ images, sectionId }) {
         setVisibleCount(vis);
         setCardWidth(cw);
 
-        // Immediately reposition without animation so there's no jump
         jumpTo(indexRef.current, cw, vis);
     }, [jumpTo]);
 
@@ -81,7 +76,6 @@ function GallerySlider({ images, sectionId }) {
         return () => ro.disconnect();
     }, [measure]);
 
-    // ── Handle infinite‑loop wrap ────────────────────────────
     const handleTransitionEnd = useCallback(() => {
         const cur = indexRef.current;
         const cw = cardWidthRef.current;
@@ -94,7 +88,6 @@ function GallerySlider({ images, sectionId }) {
         }
     }, [origLen, jumpTo]);
 
-    // ── Autoplay ─────────────────────────────────────────────
     useEffect(() => {
         const tick = () => {
             if (isPausedRef.current) return;
@@ -109,7 +102,7 @@ function GallerySlider({ images, sectionId }) {
         return () => clearInterval(id);
     }, [slideTo]);
 
-    // ── Manual nav ───────────────────────────────────────────
+    // ── Manual nav ──
     const prev = () => {
         if (cardWidthRef.current === 0) return;
         slideTo(indexRef.current - 1, cardWidthRef.current, visibleRef.current);
@@ -125,7 +118,6 @@ function GallerySlider({ images, sectionId }) {
         slideTo(di, cardWidthRef.current, visibleRef.current);
     };
 
-    // ── Build tripled array for render ───────────────────────
     const tripled = buildTripled(visibleCount);
     const totalCards = tripled.length;
     const trackWidth = totalCards * (cardWidth + GAP) - GAP;
@@ -210,37 +202,37 @@ function GallerySlider({ images, sectionId }) {
 export default function UrbanTransformation() {
 
     const jaipurGalleryImages = [
-        { url: "/New-16.png", title: "Heritage Tourist Destinations", desc: "Integrated transport and utility corridors improving urban mobility across Jaipur." },
-        { url: "/Urban-8.jpeg", title: "War Memorial", desc: "Revitalized old city lanes blending Rajput heritage with modern pedestrian design." },
-        { url: "/New-19.png", title: "Modern Flyovers and Underpasses", desc: "Facade restoration and street-level beautification of Jaipur's iconic pink zone." },
-        { url: "/Urban-9.jpeg", title: "Sculptures and Monuments", desc: "Transit-oriented development creating vibrant mixed-use zones near metro stations." },
-        { url: "/Urban-10.jpeg", title: "Urban Green Lungs", desc: "New parks and green corridors woven into the urban fabric for ecological balance." },
+        { url: "/new-16.webp", title: "Heritage Tourist Destinations", desc: "Integrated transport and utility corridors improving urban mobility across Jaipur." },
+        { url: "/urban-8.webp", title: "War Memorial", desc: "Revitalized old city lanes blending Rajput heritage with modern pedestrian design." },
+        { url: "/new-19.webp", title: "Modern Flyovers and Underpasses", desc: "Facade restoration and street-level beautification of Jaipur's iconic pink zone." },
+        { url: "/urban-9.webp", title: "Sculptures and Monuments", desc: "Transit-oriented development creating vibrant mixed-use zones near metro stations." },
+        { url: "/urban-10.webp", title: "Urban Green Lungs", desc: "New parks and green corridors woven into the urban fabric for ecological balance." },
     ];
 
     const kotaGalleryImages = [
-        { url: "/Urban-3.jpeg", title: "Chambal River Front", desc: "Waterfront transformation with ghats, plazas and cultural spaces." },
-        { url: "/Urban-4.jpeg", title: "City Park Kota", desc: "One of the largest urban parks developed with landscape architecture and public recreation zones." },
-        { url: "/Urban-5.png", title: "Seven Wonders Park", desc: "Iconic themed public attraction enhancing tourism and city identity." },
-        { url: "/UrbanTransformation-Kota-4.JPG", title: "World Class UnderPass", desc: "Redesigned intersections with smart signals improving pedestrian safety and traffic flow." },
-        { url: "/Urban-7.jpeg", title: "Old Market Revival", desc: "Heritage market street revamped with modern amenities while preserving cultural character." },
-        { url: "/Urban-6.jpeg", title: "Public Art Murals", desc: "Large-scale murals transforming blank walls into vibrant canvases of local history." },
-        { url: "/New-29.png", title: "Urban Street Lighting", desc: "Solar-powered LED streetscape upgrade making Kota safer and more energy-efficient." },
+        { url: "/urban-3.webp", title: "Chambal River Front", desc: "Waterfront transformation with ghats, plazas and cultural spaces." },
+        { url: "/urban-4.webp", title: "City Park Kota", desc: "One of the largest urban parks developed with landscape architecture and public recreation zones." },
+        { url: "/urban-5.webp", title: "Seven Wonders Park", desc: "Iconic themed public attraction enhancing tourism and city identity." },
+        { url: "/urbantransformation-kota-4.webp", title: "World Class UnderPass", desc: "Redesigned intersections with smart signals improving pedestrian safety and traffic flow." },
+        { url: "/urban-7.webp", title: "Old Market Revival", desc: "Heritage market street revamped with modern amenities while preserving cultural character." },
+        { url: "/urban-6.webp", title: "Public Art Murals", desc: "Large-scale murals transforming blank walls into vibrant canvases of local history." },
+        { url: "/new-29.webp", title: "Urban Street Lighting", desc: "Solar-powered LED streetscape upgrade making Kota safer and more energy-efficient." },
     ];
 
     const amritsarGalleryImages = [
-        { url: "/Urban-11.jpeg", title: "Golden Temple Precinct", desc: "Pedestrianised heritage precinct around the Golden Temple enhancing pilgrim experience." },
-        { url: "/UrbanTransformation-Kota-4.JPG", title: "Hall Bazaar Revival", desc: "Iconic marketplace restored with uniform facades, improved lighting and signage." },
-        { url: "/Urban-14.png", title: "Jalianwala Bagh Mashal", desc: "Memorial gardens sensitively redesigned for remembrance, education and reflection." },
-        { url: "/Urban-13.jpeg", title: "Street Sculpture", desc: "Upgraded public plaza and tourist facilities at the iconic Wagah–Attari crossing." },
-        { url: "/Urban-17.png", title: "Public Space Restoration", desc: "Mughal-era garden revived with original layout, water features and heritage signage." },
+        { url: "/urban-11.webp", title: "Golden Temple Precinct", desc: "Pedestrianised heritage precinct around the Golden Temple enhancing pilgrim experience." },
+        { url: "/urbantransformation-kota-4.webp", title: "Hall Bazaar Revival", desc: "Iconic marketplace restored with uniform facades, improved lighting and signage." },
+        { url: "/urban-14.webp", title: "Jalianwala Bagh Mashal", desc: "Memorial gardens sensitively redesigned for remembrance, education and reflection." },
+        { url: "/urban-13.webp", title: "Street Sculpture", desc: "Upgraded public plaza and tourist facilities at the iconic Wagah–Attari crossing." },
+        { url: "/urban-17.webp", title: "Public Space Restoration", desc: "Mughal-era garden revived with original layout, water features and heritage signage." },
     ];
 
     const newspaperImages = [
-        { url: "/Urban-1.jpeg", alt: "Kota City News" },
-        { url: "/Urban-2.jpeg", alt: "Kota Front Page" },
-        { url: "/Kota-Transformation2.jpg", alt: "Jaipur Front Page 2046" },
-        { url: "/Kota-Transformation1.jpg", alt: "Dainik Bhaskar" },
-        { url: "/Jaipur-Transformation.jpg", alt: "Rajasthan Patrika" },
+        { url: "/urban-1.webp", alt: "Kota City News" },
+        { url: "/urban-2.webp", alt: "Kota Front Page" },
+        { url: "/kota-transformation2.webp", alt: "Jaipur Front Page 2046" },
+        { url: "/kota-transformation1.webp", alt: "Dainik Bhaskar" },
+        { url: "/jaipur-transformation.webp", alt: "Rajasthan Patrika" },
     ];
 
     return (
@@ -248,13 +240,7 @@ export default function UrbanTransformation() {
 
             {/* ── Hero ── */}
             <div className="About_container_image">
-                <img src="/66X48-Night10.jpg" alt="Modern Architecture Interior Design" loading="lazy" />
-                <div className="image_overlay">
-                    <div className="overlay_content">
-                        <h1>Urban Transformation</h1>
-                        <p>Experience the Evolution</p>
-                    </div>
-                </div>
+                <img src="/new-urban-architectecture-banner.webp" alt="Modern Architecture Interior Design" loading="lazy" />
             </div>
 
             {/* ── Fan / Newspaper section ── */}

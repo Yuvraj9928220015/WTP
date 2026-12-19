@@ -80,12 +80,15 @@
 
 /* ── Hero ── */
 .la-hero {
-    height: 90vh;
-    min-height: 650px;
-    background-image: url('/LandscapeArchitecture-2.JPG');
-    background-size: cover;
-    background-position: center;
-    position: relative;
+   width: 100%;
+   height: 100%;
+}
+
+.la-hero img {
+   width: 100%;
+   height: 100%;
+   background-repeat: no-repeat;
+   background-size: cover;
 }
 
 .la-hero-overlay {
