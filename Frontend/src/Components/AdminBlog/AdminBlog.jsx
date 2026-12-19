@@ -39,7 +39,7 @@ export default function AdminBlog() {
   const [urlHandleTouched, setUrlHandleTouched] = useState(false);
   const [pageTitleTouched, setPageTitleTouched] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [formKey, setFormKey] = useState(0); // editor + file input reset
+  const [formKey, setFormKey] = useState(0);
 
   // List
   const [blogs, setBlogs] = useState([]);
@@ -63,7 +63,6 @@ export default function AdminBlog() {
     if (isAuthenticated) fetchBlogs();
   }, [isAuthenticated, fetchBlogs]);
 
-  // Title se URL handle + page title auto-fill (jab tak user khud edit na kare)
   useEffect(() => {
     if (!urlHandleTouched) setUrlHandle(cleanHandle(title));
     if (!pageTitleTouched) setPageTitle(title);
@@ -169,7 +168,6 @@ export default function AdminBlog() {
     }
   };
 
-  // ───────── Login screen ─────────
   if (!isAuthenticated) {
     return (
       <div className="admin-login-wrapper">
