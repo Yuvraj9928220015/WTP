@@ -9,8 +9,16 @@ const Blog = require("../Modal/Blog.js");
 const router = express.Router();
 
 // ───────────── Upload setup ─────────────
-const UPLOAD_DIR = path.join(process.cwd(), "uploads");
-if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+// Vercel pe disk read-only hota hai, sirf /tmp likhne layak hai (temporary)
+const UPLOAD_DIR = process.env.VERCEL
+  ? "/tmp/uploads"
+  : path.join(process.cwd(), "uploads");
+
+try {
+  if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+} catch (err) {
+  console.warn("Upload dir create nahi hua:", err.message);
+}
 
 const storage = multer.diskStorage({
   destination: (req, file, cb) => cb(null, UPLOAD_DIR),
