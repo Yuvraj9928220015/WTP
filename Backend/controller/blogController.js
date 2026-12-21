@@ -1,7 +1,6 @@
 const Blog = require("../model/Blog");
 const slugify = require("slugify");
 
-// Blog create karo
 exports.createBlog = async (req, res) => {
   try {
     const blog = await Blog.create({
@@ -22,7 +21,6 @@ exports.createBlog = async (req, res) => {
   }
 };
 
-// Saare blogs lao
 exports.getBlogs = async (req, res) => {
   try {
     const blogs = await Blog.find({ status: "published" }).sort({
@@ -34,7 +32,6 @@ exports.getBlogs = async (req, res) => {
   }
 };
 
-// Ek blog slug se lao
 exports.getBlogBySlug = async (req, res) => {
   try {
     const blog = await Blog.findOne({ slug: req.params.slug });

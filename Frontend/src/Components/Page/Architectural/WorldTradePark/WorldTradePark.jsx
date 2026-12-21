@@ -50,7 +50,6 @@ function GoldDivider() {
     );
 }
 
-
 function Corner({ pos }) {
     return (
         <svg className={`wtp-corner ${pos}`} viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">

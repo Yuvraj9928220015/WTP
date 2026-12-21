@@ -8,8 +8,6 @@ const Blog = require("../Modal/Blog.js");
 
 const router = express.Router();
 
-// ───────────── Upload setup ─────────────
-// Vercel pe disk read-only hota hai, sirf /tmp likhne layak hai (temporary)
 const UPLOAD_DIR = process.env.VERCEL
   ? "/tmp/uploads"
   : path.join(process.cwd(), "uploads");
@@ -32,7 +30,7 @@ const storage = multer.diskStorage({
 
 const upload = multer({
   storage,
-  limits: { fileSize: 10 * 1024 * 1024 }, // 10MB
+  limits: { fileSize: 10 * 1024 * 1024 },
   fileFilter: (req, file, cb) => {
     if (file.mimetype && file.mimetype.startsWith("image/")) return cb(null, true);
     cb(new Error("Only image files are allowed!"));
@@ -44,7 +42,6 @@ function removeImage(url) {
   fs.unlink(path.join(UPLOAD_DIR, path.basename(url)), () => {});
 }
 
-// ───────────── Helpers ─────────────
 const ALLOWED_CATEGORIES = ["Blog", "Guides"];
 
 function cleanCategory(cat) {
@@ -61,7 +58,6 @@ function cleanHandle(str) {
     .replace(/^-|-$/g, "");
 }
 
-// urlHandle -> slug -> _id (is order me dhundhta hai)
 async function findBlog(identifier) {
   if (!identifier) return null;
   let blog = await Blog.findOne({ urlHandle: identifier });
@@ -70,7 +66,6 @@ async function findBlog(identifier) {
   return blog;
 }
 
-// slug / urlHandle dono me unique value nikalta hai (duplicate key error se bachne ke liye)
 async function makeUniqueSlug(base) {
   const root = base || `blog-${Date.now()}`;
   let candidate = root;
@@ -82,9 +77,6 @@ async function makeUniqueSlug(base) {
   return candidate;
 }
 
-// ───────────── Routes ─────────────
-
-// One-time migration (purane blogs me naye fields add karta hai)
 router.get("/migrate/add-fields", async (req, res) => {
   try {
     const blogs = await Blog.find();

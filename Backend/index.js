@@ -4,17 +4,16 @@ const express = require("express");
 const mongoose = require("mongoose");
 const path = require("path");
 const cors = require("cors");
+
 const app = express();
 const port = process.env.PORT || 7040;
 
 // Models
 const Contact = require("./Modal/contactModal");
 
-// Middleware
 app.use(express.json({ limit: "10mb" }));
 app.use(express.urlencoded({ extended: true }));
 
-// CORS configuration
 app.use(
     cors({
         origin: [
@@ -31,10 +30,13 @@ app.use(
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
 
-// NOTE: Vercel pe disk persistent nahi hota, uploads yahan save nahi honge
-app.use("/uploads", express.static(path.join(process.cwd(), "uploads")));
+// Uploads (Vercel pe /tmp temporary hota hai)
+const UPLOAD_DIR = process.env.VERCEL
+    ? "/tmp/uploads"
+    : path.join(process.cwd(), "uploads");
+app.use("/uploads", express.static(UPLOAD_DIR));
 
-// MongoDB connection (serverless-safe, cached)
+// Database
 const MONGO_URL = process.env.MONGO_URL || "mongodb://127.0.0.1:27017/WTP";
 
 let cached = global.mongooseCache;
@@ -59,19 +61,25 @@ async function connectDB() {
     return cached.conn;
 }
 
-// Har request se pehle DB connected hona chahiye
 app.use(async (req, res, next) => {
     try {
         await connectDB();
         next();
     } catch (error) {
-        res.status(500).json({
-            success: false,
-            message: "Database connection failed",
-        });
+        res.status(500).json({ success: false, message: "Database connection failed" });
     }
 });
 
+// Admin protection
+function adminAuth(req, res, next) {
+    const key = req.headers["x-admin-key"];
+    if (!process.env.ADMIN_API_KEY || key !== process.env.ADMIN_API_KEY) {
+        return res.status(401).json({ success: false, message: "Unauthorized" });
+    }
+    next();
+}
+
+// Blog routes
 app.use("/api/blogs", require("./router/blogRoutes"));
 
 app.get("/", (req, res) => {
@@ -79,9 +87,9 @@ app.get("/", (req, res) => {
         message: "WTP API is running!",
         endpoints: {
             "GET /": "Health check",
-            "GET /contact": "Get all contacts",
+            "GET /contact": "Get all contacts (admin)",
             "POST /contact": "Create new contact",
-            "DELETE /contact/:id": "Delete contact by ID",
+            "DELETE /contact/:id": "Delete contact by ID (admin)",
             "GET /contact-form": "View contact form",
             "GET /api/blogs": "All blogs",
             "GET /api/blogs/:identifier": "Single blog (urlHandle / slug)",
@@ -89,20 +97,15 @@ app.get("/", (req, res) => {
     });
 });
 
-// Render contact form (EJS)
 app.get("/contact-form", (req, res) => {
     res.render("contact");
 });
 
-// POST - Create new contact
 app.post("/contact", async (req, res) => {
     try {
         const { name, email, subject, message } = req.body;
 
-        console.log("📝 Received contact form data:", req.body);
-
         if (!name || !email || !subject || !message) {
-            console.log("❌ Validation failed: Missing required fields");
             return res.status(400).json({
                 success: false,
                 message: "All fields are required",
@@ -110,15 +113,12 @@ app.post("/contact", async (req, res) => {
             });
         }
 
-        const newContact = new Contact({
+        const savedContact = await new Contact({
             name: name.trim(),
             email: email.trim().toLowerCase(),
             subject: subject.trim(),
             message: message.trim(),
-        });
-
-        const savedContact = await newContact.save();
-        console.log("✅ Contact data saved to database:", savedContact._id);
+        }).save();
 
         res.status(201).json({
             success: true,
@@ -133,32 +133,21 @@ app.post("/contact", async (req, res) => {
         });
     } catch (error) {
         console.error("❌ Error saving Contact:", error);
-        res.status(500).json({
-            success: false,
-            message: "Server error while saving contact.",
-            error: error.message,
-        });
+        res.status(500).json({ success: false, message: "Server error while saving contact." });
     }
 });
 
-// GET - Get all contacts
-app.get("/contact", async (req, res) => {
+app.get("/contact", adminAuth, async (req, res) => {
     try {
         const contacts = await Contact.find().sort({ createdAt: -1 });
-        console.log(`📋 Retrieved ${contacts.length} contacts from database`);
         res.status(200).json({ success: true, count: contacts.length, data: contacts });
     } catch (error) {
         console.error("❌ Error fetching contacts:", error);
-        res.status(500).json({
-            success: false,
-            message: "Server error while fetching contacts.",
-            error: error.message,
-        });
+        res.status(500).json({ success: false, message: "Server error while fetching contacts." });
     }
 });
 
-// GET - Get single contact by ID
-app.get("/contact/:id", async (req, res) => {
+app.get("/contact/:id", adminAuth, async (req, res) => {
     try {
         const contact = await Contact.findById(req.params.id);
         if (!contact) {
@@ -167,57 +156,31 @@ app.get("/contact/:id", async (req, res) => {
         res.status(200).json({ success: true, data: contact });
     } catch (error) {
         console.error("❌ Error fetching contact:", error);
-        res.status(500).json({
-            success: false,
-            message: "Server error while fetching contact.",
-            error: error.message,
-        });
+        res.status(500).json({ success: false, message: "Server error while fetching contact." });
     }
 });
 
-// DELETE - Delete contact by ID
-app.delete("/contact/:id", async (req, res) => {
+app.delete("/contact/:id", adminAuth, async (req, res) => {
     try {
         const contact = await Contact.findByIdAndDelete(req.params.id);
         if (!contact) {
             return res.status(404).json({ success: false, message: "Contact not found" });
         }
-        console.log(`🗑️ Contact deleted: ${contact._id}`);
-        res.status(200).json({
-            success: true,
-            message: "Contact deleted successfully",
-            data: contact,
-        });
+        res.status(200).json({ success: true, message: "Contact deleted successfully", data: contact });
     } catch (error) {
         console.error("❌ Error deleting contact:", error);
-        res.status(500).json({
-            success: false,
-            message: "Server error while deleting contact.",
-            error: error.message,
-        });
+        res.status(500).json({ success: false, message: "Server error while deleting contact." });
     }
 });
 
-// Error handling middleware
 app.use((err, req, res, next) => {
     console.error("❌ Server Error:", err.stack);
-    res.status(500).json({
-        success: false,
-        message: "Something went wrong",
-        error: err.message,
-    });
+    res.status(500).json({ success: false, message: "Something went wrong" });
 });
 
-// Local pe server start karo, Vercel pe nahi (wahan VERCEL env set hota hai)
 if (!process.env.VERCEL) {
-    app.listen(port, (err) => {
-        if (err) {
-            console.error("❌ Failed to start server:", err);
-            return;
-        }
-        console.log(`🚀 Server started successfully on http://localhost:${port}`);
-        console.log(`📋 View contact form at: http://localhost:${port}/contact-form`);
-        console.log(`📝 Blog API: http://localhost:${port}/api/blogs`);
+    app.listen(port, () => {
+        console.log(`🚀 Server started on http://localhost:${port}`);
     });
 }
 

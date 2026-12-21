@@ -28,9 +28,8 @@ function stripUnderlineTags(text) {
 export default function BlogDetail() {
   const { slug } = useParams();
   const [blog, setBlog] = useState(null);
-  const [status, setStatus] = useState("loading"); // loading | done | notfound
+  const [status, setStatus] = useState("loading");
 
-  // Blog fetch
   useEffect(() => {
     let cancelled = false;
     setStatus("loading");
@@ -58,7 +57,6 @@ export default function BlogDetail() {
     };
   }, [slug]);
 
-  // Title / meta / canonical
   useEffect(() => {
     if (!blog) return;
     return applySeo({
@@ -69,8 +67,6 @@ export default function BlogDetail() {
     });
   }, [blog]);
 
-  // Admin ka custom script / JSON-LD ko <head> me inject karo
-  // (dangerouslySetInnerHTML se <script> execute nahi hota)
   useEffect(() => {
     if (!blog?.script) return;
 
