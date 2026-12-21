@@ -133,7 +133,7 @@ export default function Conservation() {
                                     </div>
                                     <div className="conservation-slider-item">
                                         <div className="conservation-slider-image">
-                                            <img src="/Conservation-2.webp" alt="Green Building" />
+                                            <img src="/conservation-2.webp" alt="Green Building" />
                                         </div>
                                         <div className="conservation-slider-content">
                                             <h3>Blending Heritage with Modernity</h3>

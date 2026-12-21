@@ -23,7 +23,7 @@ export default function Footer() {
         <div className="footer-column">
           <h3 className="footer-title">About</h3>
           <ul className="footer-links">
-            <li><a href="/team">Team</a></li>
+            <li><a href="/about">About</a></li>
             <li><a href="/awards">Awards</a></li>
           </ul>
         </div>

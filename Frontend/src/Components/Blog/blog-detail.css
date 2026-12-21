@@ -254,3 +254,24 @@
   background: #2c2825;
   color: #fff;
 }
+
+.blog-container::before,
+.blog-detail-container::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 94px;
+  background: #1a1a1a;
+  z-index: 9;
+  pointer-events: none;
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .blog-container::before,
+  .blog-detail-container::before {
+    height: 76px;
+  }
+}

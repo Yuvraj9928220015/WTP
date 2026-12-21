@@ -43,13 +43,6 @@ export default function News() {
             ]
         },
         {
-            id: 5,
-            title: "Press Release",
-            images: [
-                `/news-d1.webp`
-            ]
-        },
-        {
             id: 6,
             title: "Announcements",
             images: [

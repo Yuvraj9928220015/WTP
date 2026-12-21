@@ -59,7 +59,7 @@ export default function Monuments() {
                         <div className="destinations-grid">
                             <div className="destination-card large-card-container">
                                 <img
-                                    src="Heritage-2.png"
+                                    src="heritage-2-png.webp"
                                     alt="Kelingking Beach"
                                     className="destination-image"
                                 />
@@ -78,7 +78,7 @@ export default function Monuments() {
                             <div className="right-column">
                                 <div className="destination-card small-card">
                                     <img
-                                        src="monuments-1.jpg"
+                                        src="monuments-1.webp"
                                         alt="Grand Palace"
                                         className="destination-image"
                                     />
@@ -96,7 +96,7 @@ export default function Monuments() {
 
                                 <div className="destination-card small-card">
                                     <img
-                                        src="monuments-4.jpg"
+                                        src="monuments-4.webp"
                                         alt="Cappadocia"
                                         className="destination-image"
                                     />
@@ -114,7 +114,7 @@ export default function Monuments() {
 
                                 <div className="destination-card medium-card">
                                     <img
-                                        src="monuments-3.JPG"
+                                        src="monuments-3.webp"
                                         alt="Padar Island"
                                         className="destination-image"
                                     />
@@ -139,7 +139,7 @@ export default function Monuments() {
                     <div className="monuments-collage-grid">
                         <div className="collage-left-column">
                             <div className="collage-card">
-                                <img src="monuments-5.JPG" alt="Luxury hotel pool overlooking Mehrangarh Fort" className="collage-image" />
+                                <img src="monuments-5.webp" alt="Luxury hotel pool overlooking Mehrangarh Fort" className="collage-image" />
                                 <div className="card-overlay">
                                     <div className="card-content">
                                         <h2 className="destination-title">Ship Monument, Kota</h2>
@@ -152,7 +152,7 @@ export default function Monuments() {
                                 </div>
                             </div>
                             <div className="collage-card">
-                                <img src="monuments-6.jpeg" alt="Outdoor lounge area by a pool" className="collage-image" />
+                                <img src="monuments-6.webp" alt="Outdoor lounge area by a pool" className="collage-image" />
                                 <div className="card-overlay">
                                     <div className="card-content">
                                         <h2 className="destination-title">Sainik Circle Monument, Kota</h2>
@@ -167,7 +167,7 @@ export default function Monuments() {
                         </div>
                         <div className="collage-right-column">
                             <div className="collage-card">
-                                <img src="monuments-8.jpeg" alt="Modern interior with glass walls and structural beams" className="collage-image" />
+                                <img src="monuments-8.webp" alt="Modern interior with glass walls and structural beams" className="collage-image" />
                                 <div className="card-overlay">
                                     <div className="card-content">
                                         <h2 className="destination-title">Vivekananda Monument, Kota</h2>
@@ -242,7 +242,7 @@ export default function Monuments() {
                     <div className="experience-right">
                         <div className="main-image-container">
                             <img
-                                src="monuments-2.jpg"
+                                src="monuments-2.webp"
                                 alt="Adventure Experience"
                                 className="main-experience-image"
                             />

@@ -509,3 +509,24 @@
     font-size: 1.2rem;
   }
 }
+
+.blog-container::before,
+.blog-detail-container::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 94px;
+  background: #1a1a1a;
+  z-index: 9;
+  color: #ffffff;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .blog-container::before,
+  .blog-detail-container::before {
+    height: 76px;
+  }
+}

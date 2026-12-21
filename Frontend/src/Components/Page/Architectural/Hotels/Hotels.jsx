@@ -7,7 +7,7 @@ export default function Hotels() {
     const rooms = [
         {
             id: 1,
-            image: 'Hotel-design.png',
+            image: 'hotel-design.webp',
             title: 'Shiv Vilas',
             description: 'A grand royal retreat where timeless elegance meets luxurious hospitality.',
         },

@@ -41,7 +41,7 @@ const galleryGroups = [
         {
             id: "gc2",
             badge: "ICON",
-            img: "/PatrikaGate-10.webp",
+            img: "/patrikagate-10.webp",
             imgAlt: "Guardian Elephants",
             title: "Royal Craftsmanship ",
             desc: "a magnificent showcase of Rajasthan’s extraordinary craftsmanship, sculptural detailing and ornamental frescoes",
@@ -49,7 +49,7 @@ const galleryGroups = [
         {
             id: "gc3",
             badge: "EPIC",
-            img: "/Maills-new-image-7.webp",
+            img: "/maills-new-image-7.webp",
             imgAlt: "Rajput Soldiers",
             title: "Decorative elephant",
             desc: "sculptures stand as symbols of power, dignity, prosperity, and ceremonial importance",
@@ -97,7 +97,7 @@ const storyGroups = [
         {
             id: "sg2",
             badge: "HERITAGE",
-            img: "PatrikaGate-18.png",
+            img: "patrikagate-18.webp",
             imgAlt: "Architectural Wonder",
             title: "The Elegance of Stone Jali Craft",
             desc: "Intricately carved stone jali screens filter light beautifully into the interiors while showcasing the refined craftsmanship and geometric precision of traditional Rajasthani artisans.",

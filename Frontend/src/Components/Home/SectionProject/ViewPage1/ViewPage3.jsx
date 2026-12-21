@@ -7,39 +7,39 @@ export default function ViewPage3() {
 
     const images = [
         {
-            src: "./public/DSC_0.webp",
+            src: "./public/dsc_0.webp",
             alt: "World Trade Park Interior 1",
         },
         {
-            src: "./public/DSC_00.webp",
+            src: "./public/dsc_00.webp",
             alt: "World Trade Park Interior 2",
         },
         {
-            src: "./public/DSC_01.webp",
+            src: "./public/dsc_01.webp",
             alt: "World Trade Park Exterior",
         },
         {
-            src: "./public/DSC_04.webp",
+            src: "./public/dsc_04.webp",
             alt: "World Trade Park Architecture",
         },
         {
-            src: "./public/DSC_8.webp",
+            src: "./public/dsc_8.webp",
             alt: "World Trade Park Architecture",
         },
         {
-            src: "./public/DSC_80.webp",
+            src: "./public/dsc_80.webp",
             alt: "World Trade Park Architecture",
         },
         {
-            src: "./public/DSC_81.webp",
+            src: "./public/dsc_81.webp",
             alt: "World Trade Park Architecture",
         },
         {
-            src: "./public/DSC_82.webp",
+            src: "./public/dsc_82.webp",
             alt: "World Trade Park Architecture",
         },
         {
-            src: "./public/DSC_84.webp",
+            src: "./public/dsc_84.webp",
             alt: "World Trade Park Architecture",
         }
     ];

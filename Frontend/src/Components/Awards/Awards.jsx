@@ -6,8 +6,8 @@ const awardsData = [
         id: 1,
         category: "AWARDS & FELICITATIONS ",
         images: [
-            'Awards-New-image-1.png',
-            'Awards-New-image-2.png',
+            'awards-new-image-1.webp',
+            'awards-new-image-2.webp',
         ],
         achievements: [
             { year: '2025', text: 'Pride of Rajasthan’ Award by Hon ble Chief Minister of Rajasthan' },
@@ -21,9 +21,9 @@ const awardsData = [
         id: 2,
         category: "Rajasthan",
         images: [
-            'Awards-New-image-3.png',
-            // 'Awards-7.jpg',
-            // 'Awards-8.jpg'
+            'awards-new-image-3.webp',
+            // 'awards-7.webp',
+            // 'awards-8.webp'
         ],
         achievements: [
             { year: '2018', text: 'Outstanding Achievement Award by Pride of Rajasthan Awards' },
@@ -36,8 +36,8 @@ const awardsData = [
         id: 3,
         category: "(India), Odisha Chapter",
         images: [
-            'Awards-New-image-4.png',
-            'Awards-New-image-5.png'
+            'awards-new-image-4.webp',
+            'awards-new-image-5.webp'
         ],
         achievements: [
             { year: '2016', text: 'Awarded by “MyFM - Dainik Bhaskar Group” for Best Architect of the year. ' },
@@ -49,12 +49,12 @@ const awardsData = [
         id: 4,
         category: "Commercial Architecture",
         images: [
-            'Awards-New-image-6.png',
-            'Awards-New-image-7.png',
-            'Awards-New-image-8.png',
-            'Awards-New-image-9.png',
-            'Awards-New-image-10.png',
-            'Awards-New-image-11.png'
+            'awards-new-image-6.webp',
+            'awards-new-image-7.webp',
+            'awards-new-image-8.webp',
+            'awards-new-image-9.webp',
+            'awards-new-image-10.webp',
+            'awards-new-image-11.webp'
         ],
         achievements: [
             { year: '2015', text: 'Best Commercial High Rise Architecture Award by “Indian Property Awards 2015' },
@@ -70,8 +70,8 @@ const awardsData = [
         id: 5,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-New-image-12.png',
-            'Awards-New-image-13.png',
+            'awards-new-image-12.webp',
+            'awards-new-image-13.webp',
         ],
         achievements: [
             { year: '2010', text: 'Best Entrepreneur Engineer award by “United Engineers Council, Rajasthan' },
@@ -87,9 +87,9 @@ const awardsData = [
         category: "Architectural Engineering. ",
         images: [
             // '/JCI-2006.jpg',
-            'Awards-New-image-14.png',
-            'Awards-New-image-15.png',
-            'Awards-New-image-16.png'
+            'awards-new-image-14.webp',
+            'awards-new-image-15.webp',
+            'awards-new-image-16.webp'
         ],
         achievements: [
             { year: '2006', text: 'Most Outstanding Young Person Award by “JCI Jaipur' },
@@ -104,10 +104,10 @@ const awardsData = [
         id: 7,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-New-image-17.png',
-            'Awards-New-image-18.png',
-            'Awards-New-image-19.png',
-            'Awards-New-image-20.png'
+            'awards-new-image-17.webp',
+            'awards-new-image-18.webp',
+            'awards-new-image-19.webp',
+            'awards-new-image-20.webp'
         ],
         achievements: [
             { year: '2004', text: ' Honored for eminence in the field of Architecture and Building Design by His Excellency, The Governor of Rajasthan, Sh. Madan Lal Khurana on 18th Feb, 2004 by Keshav Navneet.' },
@@ -122,10 +122,10 @@ const awardsData = [
         id: 8,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-New-image-21.png',
-            'Awards-New-image-22.png',
-            'Awards-New-image-23.png',
-            'Awards-New-image-24.png'
+            'awards-new-image-21.webp',
+            'awards-new-image-22.webp',
+            'awards-new-image-23.webp',
+            'awards-new-image-24.webp'
         ],
         achievements: [
             { year: '2002', text: ' Felicitated by Hon’ble Vice President of India, Sh. Bhairon Singh Shekhawat for the design of Tagore Hospital and Research Institute, Jaipur. ' },
@@ -140,9 +140,9 @@ const awardsData = [
         id: 9,
         category: "Architectural Engineering. ",
         images: [
-            'Awards-New-image-25.png',
-            'Awards-New-image-26.png',
-            'Awards-New-image-27.png'
+            'awards-new-image-25.webp',
+            'awards-new-image-26.webp',
+            'awards-new-image-27.webp'
         ],
         achievements: [
             { year: '1999', text: 'Selected in the Working Group constituted for the 11th Five-Year Plan for U.D.H. & L.S.G. Departments, and is the only non-governmental member.  ' },

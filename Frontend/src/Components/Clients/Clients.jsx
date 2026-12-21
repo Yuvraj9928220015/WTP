@@ -23,7 +23,7 @@ export default function Clients() {
                         <div className="col-lg-8 col-md-12 col-12">
                             <div className="Client_Container_Box">
                                 <img
-                                    src="./public/DSC_82.webp"
+                                    src="./public/dsc_82.webp"
                                     alt="Luxury Interior Design Project"
                                     loading="lazy"
                                 />
@@ -86,7 +86,7 @@ export default function Clients() {
                         <div className="col-lg-8 col-md-12 col-12">
                             <div className="Client_Container_Box">
                                 <img
-                                    src="./public/DSC_80.webp"
+                                    src="./public/dsc_80.webp"
                                     alt="Luxury Interior Design Project"
                                     loading="lazy"
                                 />
@@ -118,7 +118,7 @@ export default function Clients() {
                         <div className="col-lg-8 col-md-12 col-12">
                             <div className="Client_Container_Box">
                                 <img
-                                    src="./public/DSC_84.webp"
+                                    src="./public/dsc_84.webp"
                                     alt="Luxury Interior Design Project"
                                     loading="lazy"
                                 />
@@ -128,7 +128,7 @@ export default function Clients() {
                         <div className="col-lg-8 col-md-12 col-12">
                             <div className="Client_Container_Box">
                                 <img
-                                    src="./public/DSC_8.webp"
+                                    src="./public/dsc_8.webp"
                                     alt="Luxury Interior Design Project"
                                     loading="lazy"
                                 />
@@ -187,7 +187,7 @@ export default function Clients() {
                                 <div className="col-lg-4 col-md-6 col-sm-6 col-12">
                                     <div className="Testimonials_Box">
                                         <div className='Testimonials-image'>
-                                            <img src="./public/party.png" alt="E-commerce" />
+                                            <img src="./public/party.webp" alt="E-commerce" />
                                         </div>
                                         <div className='Testimonials_title'>
                                             Shri Sukhbir
@@ -235,7 +235,7 @@ export default function Clients() {
                                 <div className="col-lg-4 col-md-6 col-sm-6 col-12">
                                     <div className="Testimonials_Box">
                                         <div className='Testimonials-image'>
-                                            <img src="./public/party.png" alt="E-commerce" />
+                                            <img src="./public/party.webp" alt="E-commerce" />
                                         </div>
                                         <div className='Testimonials_title'>
                                             Shri Sukhbir

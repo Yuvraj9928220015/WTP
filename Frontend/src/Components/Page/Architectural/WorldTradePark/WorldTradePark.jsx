@@ -106,10 +106,10 @@ function StreetCard({ card }) {
                 <div className="street-card-body">
                     <div className="street-card-title-row">
                         <span className="stc-line l" />
-                        <h3 className="street-card-title">{card.title}</h3>
+                        <h3 className="wtp-street-card-title">{card.title}</h3>
                         <span className="stc-line r" />
                     </div>
-                    <p className="street-card-desc">{card.desc}</p>
+                    <p className="wtp-street-card-desc">{card.desc}</p>
                 </div>
             </div>
         </>
@@ -170,10 +170,10 @@ function GlobalSection() {
                                     <div className="WorldTradePark-content">
                                         <div class="street-card-title-row" bis_skin_checked="1">
                                             <span class="stc-line l"></span>
-                                            <h3 class="street-card-title"> Ethnic Street</h3>
+                                            <h3 class="wtp-street-card-title"> Ethnic Street</h3>
                                             <span class="stc-line r"></span>
                                         </div>
-                                        <p class="street-card-desc">Charming ambience with an Eiffel Tower replica and Parisian cafes</p>
+                                        <p class="wtp-street-card-desc">Charming ambience with an Eiffel Tower replica and Parisian cafes</p>
                                     </div>
                                 </div>
                             </div>
@@ -183,10 +183,10 @@ function GlobalSection() {
                                     <div className="WorldTradePark-content">
                                         <div class="street-card-title-row" bis_skin_checked="1">
                                             <span class="stc-line l"></span>
-                                            <h3 class="street-card-title">Mexican Street</h3>
+                                            <h3 class="wtp-street-card-title">Mexican Street</h3>
                                             <span class="stc-line r"></span>
                                         </div>
-                                        <p class="street-card-desc">Charming ambience with an Eiffel Tower replica and Parisian cafes</p>
+                                        <p class="wtp-street-card-desc">Charming ambience with an Eiffel Tower replica and Parisian cafes</p>
                                     </div>
                                 </div>
                             </div>

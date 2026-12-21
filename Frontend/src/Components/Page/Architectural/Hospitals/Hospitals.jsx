@@ -51,7 +51,7 @@ export default function Hospitals() {
     const properties = [
         {
             id: 1,
-            image: "Hospital-1.jpg",
+            image: "hospital-1.webp",
             price: "$930,000",
             address: "789 Lombard Street",
             sqft: "3,221",
@@ -81,7 +81,7 @@ export default function Hospitals() {
         },
         {
             id: 4,
-            image: "Hospital_DSC.jpg",
+            image: "hospital_dsc.webp",
             price: "$750,000",
             address: "321 Mission Street",
             sqft: "2,450",
@@ -94,7 +94,7 @@ export default function Hospitals() {
     const sliderProperties = [
         {
             id: 1,
-            image: "RHL-Hospital-1.jpg",
+            image: "rhl-hospital-1.webp",
             location: "RHL Hospital",
             sqft: "3.32k",
             beds: "5",
@@ -102,7 +102,7 @@ export default function Hospitals() {
         },
         {
             id: 2,
-            image: "UrbanTransformation-jaipur-11.jpg",
+            image: "urbantransformation-jaipur-11.webp",
             location: "EHCC Hospital",
             sqft: "2.22k",
             beds: "3",
@@ -110,7 +110,7 @@ export default function Hospitals() {
         },
         {
             id: 3,
-            image: "Raghudeep-eye-Hospital.jpg",
+            image: "raghudeep-eye-hospital.webp",
             location: "Raghudeep eye hospital",
             sqft: "3.15k",
             beds: "5",
@@ -118,7 +118,7 @@ export default function Hospitals() {
         },
         {
             id: 4,
-            image: "Hospital-Main-image.jpg",
+            image: "hospital-main-image.webp",
             location: "RHL Hospital",
             sqft: "2.85k",
             beds: "4",
@@ -126,7 +126,7 @@ export default function Hospitals() {
         },
         {
             id: 5,
-            image: "tagore-hopital.jpg",
+            image: "tagore-hopital.webp",
             location: "Tagore Hospital",
             sqft: "3.50k",
             beds: "4",
@@ -288,7 +288,7 @@ export default function Hospitals() {
                             <div className="about-image-section">
                                 <div className="about-image-wrapper">
                                     <img
-                                        src="Hospital-Main-image.jpg"
+                                        src="hospital-main-image.webp"
                                         alt="About Us - Real Estate Team"
                                         className="about-image"
                                     />

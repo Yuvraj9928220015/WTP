@@ -31,14 +31,14 @@ export default function InteriorDesigning() {
                         <div className="imageShowcase">
                             <div className="smallImageGrid">
                                 <div className="imageCard imageCardSmall">
-                                    <img src="Interior-4.JPG" alt="Minimalist Object 1" className="cardImage" />
+                                    <img src="interior-4.webp" alt="Minimalist Object 1" className="cardImage" />
                                 </div>
                                 <div className="imageCard imageCardSmall">
-                                    <img src="Interior-2.jpg" alt="Minimalist Object 2" className="cardImage" />
+                                    <img src="interior-2.webp" alt="Minimalist Object 2" className="cardImage" />
                                 </div>
                             </div>
                             <div className="imageCard imageCardLarge">
-                                <img src="Interior-1.png" alt="Modern Sofa" className="cardImage" />
+                                <img src="interior-1.webp" alt="Modern Sofa" className="cardImage" />
                             </div>
                         </div>
                     </div>
@@ -53,7 +53,7 @@ export default function InteriorDesigning() {
                             </p>
                         </div>
                         <div className="imageCard imageCardTall">
-                            <img src="Interior-3.JPG" alt="Stylish Interior Detail" className="cardImage" />
+                            <img src="interior-3.webp" alt="Stylish Interior Detail" className="cardImage" />
                         </div>
                     </div>
                 </section>
@@ -61,7 +61,7 @@ export default function InteriorDesigning() {
                 <section>
                     <div className="">
                         <div className="imageCard imageCardTall">
-                            <img src="Interior-5.JPG" alt="Stylish Interior Detail" className="cardImage" />
+                            <img src="interior-5.webp" alt="Stylish Interior Detail" className="cardImage" />
                         </div>
                     </div>
                 </section>
@@ -69,7 +69,7 @@ export default function InteriorDesigning() {
                 {/* ====== 3. MIDDLE SECTION ====== */}
                 <section className="contentSectionMiddle">
                     <div className="imageCard imageCardMedium">
-                        <img src="Interior-6.jpg" alt="Cozy Bedroom" className="cardImage" />
+                        <img src="interior-6.webp" alt="Cozy Bedroom" className="cardImage" />
                     </div>
                     <div className="textBlock middleText">
                         <p className="subtitleText">HARMONIOUS DESIGN</p>
@@ -91,10 +91,10 @@ export default function InteriorDesigning() {
 
                     <div className="bottomRightColumn">
                         <div className="imageCard imageCardExtraLarge">
-                            <img src="Interior-7.jpg" alt="Modern Living Room" className="cardImage" />
+                            <img src="interior-7.webp" alt="Modern Living Room" className="cardImage" />
                         </div>
                         <div className="imageCard imageCardExtraLarge">
-                            <img src="Interior-8.jpg" alt="Stylish Chair" className="cardImage" />
+                            <img src="interior-8.webp" alt="Stylish Chair" className="cardImage" />
                         </div>
                     </div>
                 </section>

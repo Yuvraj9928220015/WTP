@@ -25,7 +25,7 @@ export default function CivilEngineering() {
             id: 4,
             title: "Innovation-Driven Project Execution ",
             description: "Our civil engineering division is powered by innovation—from deploying BIM (Building Information Modeling) for accurate planning and clash detection to using smart construction methods like precast and modular building techniques. We adopt digital project management tools to ensure real-time tracking, on-time delivery, and cost control across all phases. Our focus on technology-backed execution has helped us consistently exceed industry benchmarks.",
-            image: "Civil-Detail-4.jpg",
+            image: "civil-detail-4.webp",
         }
     ];
 
@@ -34,7 +34,7 @@ export default function CivilEngineering() {
             <div className='Civi-Engineering-Container'>
                 <div className='About_container_image'>
                     <img
-                        src="./public/Civil-Banner.jpg"
+                        src="./public/civil-banner.webp"
                         alt="Modern Architecture Interior Design"
                         loading="lazy"
                     />

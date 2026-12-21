@@ -47,7 +47,7 @@ export default function Sustainability() {
                                 </div>
                                 <div
                                     className="Sustainability-image"
-                                    style={{ backgroundImage: "url('Sustainability-City-Park-Kota.jpg')" }}
+                                    style={{ backgroundImage: "url('sustainability-city-park-kota.webp')" }}
                                 ></div>
                             </div>
                         </section>
@@ -69,7 +69,7 @@ export default function Sustainability() {
                                 </div>
                                 <div
                                     className="Sustainability-image"
-                                    style={{ backgroundImage: "url('Sustainability-Traffic-Light.jpg')" }}
+                                    style={{ backgroundImage: "url('sustainability-traffic-light.webp')" }}
                                 ></div>
                             </div>
                         </section>
@@ -112,7 +112,7 @@ export default function Sustainability() {
                                 </div>
                                 <div
                                     className="Sustainability-image"
-                                    style={{ backgroundImage: "url('Sustainability-Tower-Tallest Building.jpg')" }}
+                                    style={{ backgroundImage: "url('sustainability-tower-tallest-building.webp')" }}
                                 ></div>
                             </div>
                         </section>
@@ -132,7 +132,7 @@ export default function Sustainability() {
                                 </div>
                                 <div
                                     className="Sustainability-image"
-                                    style={{ backgroundImage: "url('Sustainability-Laxmi-Mandir.jpg')" }}
+                                    style={{ backgroundImage: "url('sustainability-laxmi-mandir.webp')" }}
                                 ></div>
                             </div>
                         </section>
@@ -152,7 +152,7 @@ export default function Sustainability() {
                                 </div>
                                 <div
                                     className="Sustainability-image"
-                                    style={{ backgroundImage: "url('New-17.png')" }}
+                                    style={{ backgroundImage: "url('new-17.webp')" }}
                                 ></div>
                             </div>
                         </section>

@@ -32,13 +32,13 @@ export default function ToranDwar() {
 
                         <div className="feature-card card-historical">
                             <div className="img-wrapper">
-                                <img src="ToranDwar-New-1.jpg" alt="Ancient Torana Gate" />
+                                <img src="torandwar-new-1.webp" alt="Ancient Torana Gate" />
                             </div>
                         </div>
 
                         <div className="feature-card card-main-gate">
                             <div className="img-wrapper">
-                                <img src="ToranDwar-New-6.webp" alt="Main Toran Dwar Gate" />
+                                <img src="torandwar-new-6.webp" alt="Main Toran Dwar Gate" />
                             </div>
                         </div>
 
@@ -56,7 +56,7 @@ export default function ToranDwar() {
                                         </div>
                                         <div className="collage-img-wrap">
                                             <img
-                                                src="ToranDwar-New-4.webp"
+                                                src="torandwar-new-4.webp"
                                                 alt="Lotus Carvings"
                                             />
                                         </div>
@@ -80,7 +80,7 @@ export default function ToranDwar() {
                         <div className="Toran-collage-card Toran-collage-card--md">
                             <div className="collage-img-wrap">
                                 <img
-                                    src="ToranDwar-New-5.jpg"
+                                    src="torandwar-new-5.webp"
                                     alt="Regal Elephants"
                                 />
                             </div>
@@ -90,7 +90,7 @@ export default function ToranDwar() {
                         <div className="Toran-collage-card Toran-collage-card--tall">
                             <div className="collage-img-wrap">
                                 <img
-                                    src="ToranDwar-New-2.webp"
+                                    src="torandwar-new-2.webp"
                                     alt="Blessing Ganesha"
                                 />
                             </div>
@@ -109,7 +109,7 @@ export default function ToranDwar() {
                                         </div>
                                         <div className="collage-img-wrap">
                                             <img
-                                                src="ToranDwar-New-3.JPG"
+                                                src="torandwar-new-3.webp"
                                                 alt="Lotus Carvings"
                                             />
                                         </div>

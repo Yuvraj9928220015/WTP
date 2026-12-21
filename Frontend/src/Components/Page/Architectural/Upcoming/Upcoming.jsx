@@ -74,7 +74,7 @@ export default function Upcoming() {
 
                         <div className="col-lg-7 col-md-6 col-sm-12 col-12">
                             <div className="Upcoming-Project-Image">
-                                <img src="./public/DSC_82.webp" alt="" />
+                                <img src="./public/dsc_82.webp" alt="" />
                             </div>
                         </div>
                         <div className="col-lg-5 col-md-6 col-sm-12 col-12">
@@ -134,7 +134,7 @@ export default function Upcoming() {
                                     </div>
                                     <div className="slider-item">
                                         <div className="slider-image">
-                                            <img src="./public/DSC_81.webp" alt="Modern Interior" />
+                                            <img src="./public/dsc_81.webp" alt="Modern Interior" />
                                         </div>
                                         <div className="conservation-slider-content">
                                             <h3>Biophilic Design</h3>
@@ -154,7 +154,7 @@ export default function Upcoming() {
                                     </div>
                                     <div className="slider-item">
                                         <div className="slider-image">
-                                            <img src="./public/DSC_82.webp" alt="Modern Architecture" />
+                                            <img src="./public/dsc_82.webp" alt="Modern Architecture" />
                                         </div>
                                         <div className="conservation-slider-content">
                                             <h3>Urban Renewal Project</h3>

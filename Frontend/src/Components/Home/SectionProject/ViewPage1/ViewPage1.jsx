@@ -7,32 +7,32 @@ export default function ViewPage1() {
 
     const images = [
         {
-            src: "./public/DSC_0.webp",
+            src: "./public/dsc_0.webp",
             alt: "World Trade Park Interior 1",
             placeholder: "https://images.unsplash.com/photo-1519643381401-22c77e60520e?w=400&h=300&fit=crop"
         },
         {
-            src: "./public/DSC_00.webp",
+            src: "./public/dsc_00.webp",
             alt: "World Trade Park Interior 2",
             placeholder: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=300&fit=crop"
         },
         {
-            src: "./public/DSC_01.webp",
+            src: "./public/dsc_01.webp",
             alt: "World Trade Park Exterior",
             placeholder: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=400&h=300&fit=crop"
         },
         {
-            src: "./public/DSC_04.webp",
+            src: "./public/dsc_04.webp",
             alt: "World Trade Park Architecture",
             placeholder: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=400&h=300&fit=crop"
         },
         {
-            src: "./public/DSC_8.webp",
+            src: "./public/dsc_8.webp",
             alt: "World Trade Park Architecture",
             placeholder: "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400&h=300&fit=crop"
         },
         {
-            src: "./public/DSC_80.webp",
+            src: "./public/dsc_80.webp",
             alt: "World Trade Park Architecture",
             placeholder: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400&h=300&fit=crop"
         }
@@ -91,7 +91,7 @@ export default function ViewPage1() {
                     <div className="about-content">
                         <div className="about-left">
                             <img
-                                src="./public/DSC_0.webp"
+                                src="./public/dsc_0.webp"
                                 alt="Interior Design"
                                 className="about-image"
                                 onError={(e) => {
@@ -150,7 +150,7 @@ export default function ViewPage1() {
 
                     <div className="image-showcase">
                         <img
-                            src="./public/DSC_01.webp"
+                            src="./public/dsc_01.webp"
                             alt="Architecture"
                             className="showcase-image"
                             onError={(e) => {
@@ -158,7 +158,7 @@ export default function ViewPage1() {
                             }}
                         />
                         <img
-                            src="./public/DSC_04.webp"
+                            src="./public/dsc_04.webp"
                             alt="Interior"
                             className="showcase-image"
                             onError={(e) => {
@@ -191,7 +191,7 @@ export default function ViewPage1() {
                     <div className="services-cards-grid">
                         <div className="service-box-card">
                             <img
-                                src="./public/DSC_0.webp"
+                                src="./public/dsc_0.webp"
                                 alt="Architecture"
                                 className="service-card-image"
                                 onError={(e) => {
@@ -205,7 +205,7 @@ export default function ViewPage1() {
 
                         <div className="service-box-card">
                             <img
-                                src="./public/DSC_00.webp"
+                                src="./public/dsc_00.webp"
                                 alt="Interior Design"
                                 className="service-card-image"
                                 onError={(e) => {
@@ -219,7 +219,7 @@ export default function ViewPage1() {
 
                         <div className="service-box-card">
                             <img
-                                src="./public/DSC_01.webp"
+                                src="./public/dsc_01.webp"
                                 alt="Furniture"
                                 className="service-card-image"
                                 onError={(e) => {
@@ -233,7 +233,7 @@ export default function ViewPage1() {
 
                         <div className="service-box-card">
                             <img
-                                src="./public/DSC_04.webp"
+                                src="./public/dsc_04.webp"
                                 alt="Architecture"
                                 className="service-card-image"
                                 onError={(e) => {
@@ -285,7 +285,7 @@ export default function ViewPage1() {
 
                     <div className="description-image">
                         <img
-                            src="./public/DSC_8.webp"
+                            src="./public/dsc_8.webp"
                             alt="Interior Design"
                             className="large-image"
                             onError={(e) => {

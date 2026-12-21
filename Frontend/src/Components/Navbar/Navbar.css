@@ -11,10 +11,10 @@
 }
 
 .Navbar.scrolled {
-    background-color: #272727 !important;
+    background: #1a1a1a !important;
     backdrop-filter: blur(20px);
     box-shadow: 0 4px 20px #0000004d;
-    color: #a07e5d;
+    color: #f7f6f6;
 }
 
 .Navbar_container {
@@ -24,7 +24,6 @@
     align-items: center;
     justify-content: space-between;
     position: relative;
-    backdrop-filter: blur(20px);
     /* border-bottom: 1px solid #ffffff1a; */
     z-index: 9999;
     transition: all 0.3s ease;
@@ -156,8 +155,8 @@
 }
 
 .Navbar.scrolled .nav-horizontal li {
-    color: #a07e5d;
-    font-weight: 300;
+    color: #d8d8d8;
+    font-weight: 400;
 }
 
 a {
