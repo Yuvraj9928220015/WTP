@@ -117,7 +117,7 @@ const Navbar = () => {
                       <a href="/sustainability">Sustainability</a>
                     </li>
                     <li>
-                      <a href="/news">News</a>
+                      <a href="/blogs">Blog</a>
                     </li>
                     <li>
                       <a href="/about">About</a>

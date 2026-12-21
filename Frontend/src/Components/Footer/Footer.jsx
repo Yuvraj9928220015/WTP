@@ -8,8 +8,7 @@ export default function Footer() {
       <div className="footer-content">
         <div className="footer-column logo-column">
           <div className="footer-logo">
-            <img src="./logo-1.png" alt="Sincere Architects Logo" className="sincere-logo" />
-
+            <img src="/logo-1.webp" alt="Sincere Architects Logo" className="sincere-logo" />
           </div>
         </div>
 

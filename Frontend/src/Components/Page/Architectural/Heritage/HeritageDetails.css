@@ -3,7 +3,7 @@
      padding: clamp(100px, 4vw, 40px);
      position: relative;
      overflow-x: hidden;
-     background-image: url(/public/BACKGROUND.jpg);
+     background-image: url(/public/background.webp);
      background-position: center;
      background-repeat: no-repeat;
      background-size: cover;
