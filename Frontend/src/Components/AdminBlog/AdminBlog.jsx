@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import { API_URL, SITE_URL } from "../../config";
 import "./admin-blog.css";
 
-const ADMIN_USERNAME = "admin";
-const ADMIN_PASSWORD = "admin@2024"; // <-- apna username/password yahan set karo
+const ADMIN_USERNAME = "sincerearchitects.";
+const ADMIN_PASSWORD = "sincerearchitects.@2024";
 const AUTH_KEY = "wtp_admin_authenticated";
 
 const MDXEditorComponent = lazy(() => import("../Toolbar/MDXEditorComponent"));
@@ -16,7 +16,7 @@ function cleanHandle(str) {
 const CATEGORY_OPTIONS = ["Blog", "Guides"];
 
 export default function AdminBlog() {
-  // Auth
+
   const [isAuthenticated, setIsAuthenticated] = useState(
     () => sessionStorage.getItem(AUTH_KEY) === "true"
   );
