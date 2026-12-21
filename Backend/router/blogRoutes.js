@@ -5,7 +5,12 @@ const mongoose = require("mongoose");
 const cloudinary = require("cloudinary").v2;
 const Blog = require("../Modal/Blog.js");
 
-cloudinary.config({ secure: true }); // keys CLOUDINARY_URL se aati hain
+cloudinary.config({
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+  api_key: process.env.CLOUDINARY_API_KEY,
+  api_secret: process.env.CLOUDINARY_API_SECRET,
+  secure: true,
+});
 
 const router = express.Router();
 const FOLDER = "wtp-blogs";
