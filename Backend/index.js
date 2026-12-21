@@ -36,6 +36,15 @@ const UPLOAD_DIR = process.env.VERCEL
     : path.join(process.cwd(), "uploads");
 app.use("/uploads", express.static(UPLOAD_DIR));
 
+// TEMPORARY: sirf true/false dikhata hai, test ke baad hata dena
+app.get("/env-check", (req, res) => {
+    res.json({
+        cloudName: Boolean(process.env.CLOUDINARY_CLOUD_NAME),
+        apiKey: Boolean(process.env.CLOUDINARY_API_KEY),
+        apiSecret: Boolean(process.env.CLOUDINARY_API_SECRET),
+    });
+});
+
 // Database
 const MONGO_URL = process.env.MONGO_URL || "mongodb://127.0.0.1:27017/WTP";
 
